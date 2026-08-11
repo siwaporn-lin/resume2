@@ -1,0 +1,2150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ดร.ศิวพร ลินทะลึก | Resume</title>
+<meta name="description" content="ประวัติย่อ ดร.ศิวพร ลินทะลึก อาจารย์และนักวิจัยด้านเทคโนโลยีสารสนเทศและปัญญาประดิษฐ์เพื่อการศึกษา">
+<meta name="author" content="Siwaporn Linthaluek">
+<meta property="og:title" content="ดร.ศิวพร ลินทะลึก | Resume">
+<meta property="og:description" content="อาจารย์และนักวิจัยด้าน AI เพื่อการศึกษา วิทยากรอบรมกว่า 200 ครั้ง">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2300976A'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23F5EDE4'>ศ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   ระบบโทเคนสี — ดึงจากภาพธีมที่แนบ (retro sticker palette)
+   ========================================================= */
+:root{
+  --cream:#F5EDE4;
+  --cream-deep:#EDE2D4;
+  --paper:#FFFAF3;
+  --green:#00976A;
+  --green-dark:#046D4E;
+  --green-ink:#0A3D2C;
+  --lime:#D8E060;
+  --lime-soft:#E8EE9C;
+  --orange:#F08818;
+  --orange-soft:#FBD9AE;
+  --pink:#F06098;
+  --pink-soft:#FBD3E2;
+  --ink:#1E2A24;
+  --ink-soft:#5C6B63;
+  --line:#DCD0BE;
+
+  --r-pill:999px;
+  --r-card:22px;
+  --shadow:0 2px 0 var(--green-ink);
+  --maxw:1120px;
+  --gap:clamp(16px,3vw,28px);
+
+  --fs-hero:clamp(2.1rem,6.2vw,4.1rem);
+  --fs-h2:clamp(1.15rem,2.6vw,1.6rem);
+  --fs-h3:clamp(1rem,2vw,1.16rem);
+  --fs-body:clamp(0.94rem,1.5vw,1.02rem);
+  --fs-small:clamp(0.8rem,1.3vw,0.875rem);
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:'Noto Sans Thai',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:var(--fs-body);
+  line-height:1.75;
+  color:var(--ink);
+  background:var(--cream);
+  background-image:
+    radial-gradient(circle at 88% 6%, rgba(240,136,24,.10) 0 22%, transparent 22.5%),
+    radial-gradient(circle at 4% 42%, rgba(0,151,106,.08) 0 16%, transparent 16.5%),
+    radial-gradient(circle at 96% 78%, rgba(240,96,152,.09) 0 18%, transparent 18.5%);
+  background-attachment:fixed;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block;}
+a{color:var(--green-dark);text-underline-offset:3px;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--orange);outline-offset:3px;border-radius:6px;
+}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+.skip{position:absolute;left:-999px;top:0;z-index:200;background:var(--green);color:#fff;padding:.6rem 1rem;border-radius:0 0 12px 0;}
+.skip:focus{left:0;}
+
+/* ---------- แถบนำทางบนสุด (สไตล์แถบไลม์ในภาพ) ---------- */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:var(--lime);
+  border-bottom:2px solid var(--ink);
+}
+.topbar__inner{
+  display:flex;align-items:center;gap:.75rem;
+  padding:.5rem 0;
+}
+.brand{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:.95rem;text-decoration:none;color:var(--ink);
+  background:var(--cream);border:2px solid var(--ink);border-radius:var(--r-pill);
+  padding:.28rem .85rem;flex-shrink:0;
+}
+.brand__dot{width:14px;height:14px;border-radius:50%;background:var(--orange);border:2px solid var(--ink);}
+.navlinks{
+  display:flex;gap:.35rem;margin-left:auto;overflow-x:auto;scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+}
+.navlinks::-webkit-scrollbar{display:none;}
+.navlinks a{
+  font-size:.85rem;font-weight:600;text-decoration:none;color:var(--ink);
+  padding:.3rem .75rem;border-radius:var(--r-pill);white-space:nowrap;
+  border:2px solid transparent;transition:background .18s,border-color .18s,color .18s;
+}
+.navlinks a:hover{background:var(--cream);border-color:var(--ink);}
+.navlinks a[aria-current="true"]{background:var(--green);color:#fff;border-color:var(--ink);}
+.btn-print{
+  flex-shrink:0;font-family:inherit;font-size:.83rem;font-weight:700;cursor:pointer;
+  background:var(--ink);color:var(--lime);border:2px solid var(--ink);
+  border-radius:var(--r-pill);padding:.32rem .9rem;
+}
+.btn-print:hover{background:var(--green);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(2rem,5vw,3.6rem) 0 clamp(1.5rem,4vw,2.5rem);}
+.hero__grid{
+  display:grid;gap:var(--gap);
+  grid-template-columns:minmax(0,300px) minmax(0,1fr);
+  align-items:center;
+}
+.photo{position:relative;}
+.photo__frame{
+  position:relative;aspect-ratio:4/5;width:100%;
+  border-radius:48% 52% 44% 56% / 40% 42% 58% 60%;
+  overflow:hidden;background:var(--lime-soft);
+  border:4px solid var(--orange);
+  box-shadow:10px 10px 0 rgba(0,151,106,.18);
+}
+.photo__frame img{width:100%;height:100%;object-fit:cover;}
+.photo__ph{
+  width:100%;height:100%;display:grid;place-items:center;text-align:center;
+  background:linear-gradient(160deg,var(--lime-soft),var(--orange-soft));
+  color:var(--green-ink);font-weight:700;font-size:.85rem;padding:1rem;line-height:1.5;
+}
+.stamp{
+  position:absolute;right:-6px;top:-14px;z-index:2;
+  width:clamp(76px,17vw,104px);height:clamp(76px,17vw,104px);border-radius:50%;
+  background:var(--pink);color:#fff;border:3px solid var(--ink);
+  display:grid;place-content:center;text-align:center;
+  font-size:.66rem;font-weight:800;line-height:1.3;letter-spacing:.02em;
+  transform:rotate(9deg);
+}
+.stamp b{display:block;font-size:1.35rem;line-height:1.1;}
+
+.eyebrow{
+  display:inline-block;background:var(--green);color:#fff;
+  border:2px solid var(--ink);border-radius:var(--r-pill);
+  padding:.2rem .95rem;font-size:.78rem;font-weight:700;letter-spacing:.06em;
+  margin-bottom:.85rem;
+}
+.hero h1{
+  font-size:var(--fs-hero);font-weight:900;line-height:1.08;margin:0 0 .25rem;
+  letter-spacing:-.02em;color:var(--green-ink);
+}
+.hero h1 .accent{
+  background:linear-gradient(transparent 62%,var(--lime) 62%);padding-inline:.1em;
+}
+.hero__en{font-size:1rem;font-weight:600;color:var(--ink-soft);margin:0 0 .9rem;letter-spacing:.01em;}
+.hero__role{
+  font-weight:700;color:var(--ink);margin:0 0 .2rem;font-size:var(--fs-h3);
+}
+.hero__org{color:var(--ink-soft);margin:0 0 1rem;font-size:var(--fs-small);}
+.hero__summary{margin:0 0 1.2rem;max-width:60ch;}
+.taglist{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.3rem;padding:0;list-style:none;}
+.tag{
+  background:var(--orange);color:#fff;border:2px solid var(--ink);
+  border-radius:var(--r-pill);padding:.22rem .8rem;font-size:.78rem;font-weight:700;
+}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-family:inherit;font-size:.9rem;font-weight:700;text-decoration:none;cursor:pointer;
+  border:2px solid var(--ink);border-radius:var(--r-pill);padding:.55rem 1.3rem;
+  transition:transform .15s,box-shadow .15s;
+}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink);}
+.btn--primary{background:var(--green);color:#fff;}
+.btn--ghost{background:var(--paper);color:var(--ink);}
+
+/* ---------- แถบตัวเลขสรุป ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;
+  margin-top:clamp(1.5rem,3vw,2.2rem);
+}
+.stat{
+  background:var(--paper);border:2px solid var(--ink);border-radius:18px;
+  padding:.9rem 1rem;position:relative;overflow:hidden;
+}
+.stat::after{
+  content:"";position:absolute;right:-18px;bottom:-18px;width:56px;height:56px;
+  border-radius:50%;background:var(--lime);opacity:.45;
+}
+.stat b{display:block;font-size:1.85rem;font-weight:900;line-height:1.1;color:var(--green);}
+.stat span{font-size:.8rem;font-weight:600;color:var(--ink-soft);position:relative;z-index:1;}
+
+/* ---------- โครงสร้าง Section ---------- */
+.section{padding:clamp(2rem,4.5vw,3.2rem) 0;}
+.section + .section{border-top:2px dashed var(--line);}
+.section__head{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.pill-head{
+  display:inline-flex;align-items:center;gap:.55rem;
+  background:var(--green);color:#fff;border:2px solid var(--ink);
+  border-radius:var(--r-pill);padding:.42rem 1.35rem;
+  font-size:var(--fs-h2);font-weight:800;letter-spacing:-.01em;
+  box-shadow:4px 4px 0 rgba(10,61,44,.2);
+}
+.count-chip{
+  background:var(--lime);border:2px solid var(--ink);border-radius:var(--r-pill);
+  padding:.16rem .7rem;font-size:.78rem;font-weight:800;
+}
+.star{width:22px;height:22px;flex-shrink:0;}
+.star path{fill:var(--pink);}
+
+.grid-2{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));}
+
+/* ---------- การ์ด ---------- */
+.card{
+  background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-card);
+  padding:1.05rem 1.15rem;position:relative;
+}
+.card + .card{margin-top:.85rem;}
+.card__year{
+  display:inline-block;background:var(--lime);border:2px solid var(--ink);
+  border-radius:var(--r-pill);padding:.1rem .75rem;
+  font-size:.78rem;font-weight:800;margin-bottom:.5rem;
+}
+.card__title{font-size:var(--fs-h3);font-weight:800;margin:0 0 .2rem;color:var(--green-ink);}
+.card__sub{margin:0;color:var(--ink-soft);font-size:var(--fs-small);}
+.card__meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem;}
+.mini{
+  background:var(--cream);border:1.5px solid var(--line);border-radius:var(--r-pill);
+  padding:.1rem .65rem;font-size:.75rem;font-weight:600;color:var(--ink-soft);
+}
+.mini--role{background:var(--pink-soft);border-color:var(--pink);color:#8A2D56;}
+.mini--fund{background:var(--orange-soft);border-color:var(--orange);color:#8A4A05;}
+.card--now{border-width:3px;background:linear-gradient(180deg,#fff,var(--lime-soft));}
+.now-flag{
+  position:absolute;top:-11px;right:14px;background:var(--pink);color:#fff;
+  border:2px solid var(--ink);border-radius:var(--r-pill);
+  padding:.05rem .7rem;font-size:.72rem;font-weight:800;
+}
+
+/* ---------- ไทม์ไลน์ ---------- */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:3px solid var(--green);}
+.timeline > li{position:relative;padding-bottom:.9rem;}
+.timeline > li::before{
+  content:"";position:absolute;left:calc(-1.4rem - 9px);top:1.3rem;
+  width:15px;height:15px;border-radius:50%;background:var(--orange);border:2.5px solid var(--ink);
+}
+.timeline > li:first-child::before{background:var(--pink);}
+
+/* ---------- ทักษะ ---------- */
+.skillgroup{margin-bottom:1.1rem;}
+.skillgroup h3{
+  font-size:.92rem;font-weight:800;margin:0 0 .55rem;color:var(--green-ink);
+  display:flex;align-items:center;gap:.4rem;
+}
+.skillgroup h3::before{content:"";width:10px;height:10px;background:var(--orange);border:2px solid var(--ink);border-radius:3px;}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0;}
+.chips li{
+  background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-pill);
+  padding:.2rem .8rem;font-size:.8rem;font-weight:600;
+}
+.chips li:nth-child(3n+1){background:var(--lime-soft);}
+.chips li:nth-child(3n+2){background:var(--orange-soft);}
+.chips li:nth-child(3n+3){background:var(--pink-soft);}
+
+/* ---------- ผลงานตีพิมพ์ ---------- */
+.pub{
+  background:var(--paper);border:2px solid var(--ink);border-radius:16px;
+  padding:.85rem 1rem;margin-bottom:.7rem;display:flex;gap:.8rem;align-items:flex-start;
+}
+.pub__year{
+  flex-shrink:0;background:var(--green);color:#fff;border:2px solid var(--ink);
+  border-radius:12px;min-width:60px;text-align:center;
+  padding:.3rem .4rem;font-weight:800;font-size:.85rem;
+}
+.pub__year small{display:block;font-size:.6rem;font-weight:700;opacity:.85;}
+.pub p{margin:0;font-size:var(--fs-small);line-height:1.65;}
+.pub a{word-break:break-all;font-size:.78rem;font-weight:600;}
+.pub--intl .pub__year{background:var(--pink);}
+
+/* ---------- แถบค้นหา / กรอง ---------- */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-card);
+  padding:.8rem .9rem;margin-bottom:1.1rem;
+}
+.field{display:flex;align-items:center;gap:.45rem;flex:1 1 220px;min-width:0;}
+.field label{font-size:.8rem;font-weight:700;white-space:nowrap;}
+.field input,.field select{
+  font-family:inherit;font-size:.87rem;width:100%;min-width:0;
+  border:2px solid var(--ink);border-radius:var(--r-pill);
+  padding:.4rem .85rem;background:var(--cream);color:var(--ink);
+}
+.result-note{font-size:.8rem;font-weight:700;color:var(--ink-soft);white-space:nowrap;}
+.talklist{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.talk{
+  background:var(--paper);border:2px solid var(--ink);border-radius:16px;
+  padding:.7rem .95rem;display:grid;gap:.35rem;
+  grid-template-columns:minmax(120px,170px) 1fr;align-items:start;
+}
+.talk__date{
+  background:var(--lime);border:2px solid var(--ink);border-radius:var(--r-pill);
+  padding:.1rem .6rem;font-size:.76rem;font-weight:800;text-align:center;
+  align-self:start;
+}
+.talk__title{font-size:var(--fs-small);line-height:1.6;}
+.empty{
+  background:var(--orange-soft);border:2px dashed var(--orange);border-radius:16px;
+  padding:1.1rem;text-align:center;font-weight:600;font-size:var(--fs-small);
+}
+.more-wrap{display:flex;justify-content:center;margin-top:1rem;}
+
+/* ---------- ติดต่อ / ท้ายเว็บ ---------- */
+.contact{
+  background:var(--green);color:#fff;border:2px solid var(--ink);
+  border-radius:var(--r-card);padding:clamp(1.3rem,3.5vw,2.2rem);
+  display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+}
+.contact h2{margin:0 0 .3rem;font-size:var(--fs-h2);font-weight:900;}
+.contact p{margin:0;font-size:var(--fs-small);opacity:.92;}
+.contact ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.contact li{display:flex;align-items:center;gap:.6rem;font-size:var(--fs-small);}
+.contact a{color:#fff;font-weight:600;word-break:break-all;}
+.ico{
+  flex-shrink:0;width:32px;height:32px;border-radius:50%;background:var(--lime);
+  border:2px solid var(--ink);display:grid;place-items:center;color:var(--ink);font-weight:800;font-size:.85rem;
+}
+footer{padding:1.6rem 0 2.4rem;text-align:center;font-size:.78rem;color:var(--ink-soft);}
+
+/* ---------- ลูกเล่นดาว ---------- */
+.deco{position:absolute;pointer-events:none;opacity:.55;z-index:0;}
+.section{position:relative;}
+
+/* ---------- Motion ---------- */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  .reveal{opacity:1;transform:none;}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:860px){
+  .hero__grid{grid-template-columns:1fr;}
+  .photo{max-width:250px;margin-inline:auto;}
+  .talk{grid-template-columns:1fr;}
+  .talk__date{justify-self:start;}
+}
+@media (max-width:520px){
+  .navlinks a{font-size:.8rem;padding:.28rem .6rem;}
+  .brand span{display:none;}
+  .stat b{font-size:1.5rem;}
+  .cta .btn{flex:1 1 100%;justify-content:center;}
+}
+
+/* ---------- สำหรับพิมพ์ / บันทึกเป็น PDF ---------- */
+@media print{
+  :root{--paper:#fff;}
+  body{background:#fff;font-size:10.5pt;line-height:1.5;}
+  .topbar,.cta,.filters,.more-wrap,.deco,.stamp,.btn-print{display:none!important;}
+  .section{padding:.6rem 0;break-inside:avoid;}
+  .section + .section{border-top:1px solid #999;}
+  .card,.pub,.talk,.stat{break-inside:avoid;border-width:1px;box-shadow:none;}
+  .pill-head{box-shadow:none;background:#eee!important;color:#000!important;}
+  .contact{background:#fff;color:#000;}
+  .contact a,.ico{color:#000;}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8pt;color:#555;}
+  .talklist{display:block;}
+  .talk{display:block;margin-bottom:.25rem;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top"><span class="brand__dot"></span><span>ดร.ศิวพร ลินทะลึก</span></a>
+    <nav class="navlinks" aria-label="เมนูหลัก">
+      <a href="#about">เกี่ยวกับ</a>
+      <a href="#education">การศึกษา</a>
+      <a href="#experience">ประสบการณ์</a>
+      <a href="#research">ผลงานวิจัย</a>
+      <a href="#projects">โครงการ</a>
+      <a href="#talks">วิทยากร</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+    <button class="btn-print" id="printBtn" type="button">พิมพ์ / PDF</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div class="photo">
+          <div class="stamp"><b>200+</b>ครั้ง<br>บรรยาย</div>
+          <div class="photo__frame">
+            <!-- แทนที่ด้วยรูปของคุณ: <img src="assets/img/profile.jpg" alt="ดร.ศิวพร ลินทะลึก"> -->
+            <div class="photo__ph">วางไฟล์รูปไว้ที่<br><code>assets/img/profile.jpg</code><br>แล้วเปลี่ยนบล็อกนี้เป็นแท็ก &lt;img&gt;</div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow" id="heroEyebrow"></span>
+          <h1 id="heroName"></h1>
+          <p class="hero__en" id="heroEn"></p>
+          <p class="hero__role" id="heroRole"></p>
+          <p class="hero__org" id="heroOrg"></p>
+          <p class="hero__summary" id="heroSummary"></p>
+          <ul class="taglist" id="heroTags"></ul>
+          <div class="cta">
+            <a class="btn btn--primary" href="#contact">ติดต่อร่วมงาน</a>
+            <a class="btn btn--ghost" href="#research">ดูผลงานวิจัย</a>
+          </div>
+        </div>
+      </div>
+      <div class="stats" id="statBar"></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="pill-head">จุดแข็งโดยสรุป</h2>
+        <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6 5.3 10.6 12 12-6.7 1.4-11.3 6-12 12-.7-6-5.3-10.6-12-12C6.7 10.6 11.3 6 12 0z"/></svg>
+      </div>
+      <div class="grid-2" id="strengths"></div>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section__head"><h2 class="pill-head">การศึกษา</h2></div>
+      <ul class="timeline" id="eduList"></ul>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="pill-head">ประสบการณ์ทำงาน</h2>
+        <span class="count-chip" id="workCount"></span>
+      </div>
+      <ul class="timeline" id="workList"></ul>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="pill-head">ผลงานตีพิมพ์</h2>
+        <span class="count-chip" id="pubCount"></span>
+      </div>
+      <h3 style="font-size:var(--fs-h3);font-weight:800;margin:.2rem 0 .8rem;">บทความวิจัยในวารสาร</h3>
+      <div id="journalList"></div>
+      <h3 style="font-size:var(--fs-h3);font-weight:800;margin:1.6rem 0 .8rem;">บทความวิจัยในการประชุมวิชาการ</h3>
+      <div id="confList"></div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="pill-head">โครงการร่วมกับหน่วยงานภาครัฐ</h2>
+        <span class="count-chip" id="projCount"></span>
+      </div>
+      <div class="grid-2" id="projectList"></div>
+    </div>
+  </section>
+
+  <section class="section" id="talks">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="pill-head">ประสบการณ์วิทยากรและบริการวิชาการ</h2>
+        <span class="count-chip" id="talkCount"></span>
+      </div>
+      <div class="filters">
+        <div class="field">
+          <label for="talkSearch">ค้นหา</label>
+          <input type="search" id="talkSearch" placeholder="เช่น AI, Excel, Looker Studio">
+        </div>
+        <div class="field" style="flex:0 1 190px;">
+          <label for="talkYear">ปี พ.ศ.</label>
+          <select id="talkYear"></select>
+        </div>
+        <span class="result-note" id="talkResult"></span>
+      </div>
+      <ul class="talklist" id="talkList"></ul>
+      <div class="more-wrap"><button class="btn btn--ghost" id="talkMore" type="button">แสดงเพิ่มเติม</button></div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section__head"><h2 class="pill-head">ความสามารถด้านเทคโนโลยี</h2></div>
+      <div class="grid-2" id="skillList"></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>สนใจร่วมงานหรือเชิญเป็นวิทยากร</h2>
+          <p>ยินดีพูดคุยเรื่องการสอน งานวิจัย การอบรม AI สำหรับองค์กร และการพัฒนาสื่อดิจิทัลเพื่อการศึกษา</p>
+        </div>
+        <ul id="contactList"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p id="footText"></p>
+</footer>
+
+<script>
+/* ==========================================================
+   ข้อมูลประวัติย่อ — แก้ไขข้อมูลทั้งหมดได้ที่ตัวแปรนี้จุดเดียว
+   ========================================================== */
+const RESUME = {
+  "work": [
+    {
+      "period": "ปัจจุบัน",
+      "role": "อาจารย์ประจำหลักสูตร",
+      "org": "สาขาวิชาเทคโนโลยีดิจิทัลมีเดีย คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยธนบุรี (หน่วยงานภาคเอกชน)"
+    },
+    {
+      "period": "2568",
+      "role": "อาจารย์พิเศษ",
+      "org": "คณะบริหารธุรกิจ มหาวิทยาลัยหอการค้าไทย"
+    },
+    {
+      "period": "2565-2567",
+      "role": "อาจารย์ประจำ",
+      "org": "สาขาวิชาวิศวกรรมคอมพิวเตอร์ คณะครุศาสตร์อุตสาหกรรม มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ"
+    },
+    {
+      "period": "2564-2565",
+      "role": "นักเทคโนโลยีการศึกษา",
+      "org": "วิทยาลัยวิทยาศาสตร์การแพทย์เจ้าฟ้าจุฬาภรณ์ ราชวิทยาลัยจุฬาภรณ์"
+    },
+    {
+      "period": "2563",
+      "role": "อาจารย์พิเศษ",
+      "org": "คณะศึกษาศาสตร์ มหาวิทยาลัยราชภัฎจันทรเกษม"
+    },
+    {
+      "period": "2558-2560",
+      "role": "ผู้ช่วยนักวิจัย",
+      "org": "ศูนย์วิจัยวิจัยและเทคโนโลยีสารสนเทศ สำนักวิจัยวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ"
+    }
+  ],
+  "talks": [
+    {
+      "date": "24 กรกฎาคม 2569",
+      "title": "การอบรมเชิงปฏิบัติการ การใช้ Microsoft Excel ในการทำงาน มหาวิทยาลัยราชภัฎสวนสุนันทา",
+      "year": 2569
+    },
+    {
+      "date": "22 กรกฎาคม 2569",
+      "title": "โครงการอบรมเชิงปฏิบัติการ AI for work เทคนิคการใช้ AI เพื่อการทำงานและการเรียน ภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ องครักษ์",
+      "year": 2569
+    },
+    {
+      "date": "20 กรกฎาคม 2569",
+      "title": "โครงการ \"การสร้างสรรค์สื่อและนวัตกรรมการจัดการเรียนรู้ด้วยปัญญาประดิษฐ์ (AI)\" สำนักงานคณะกรรมการส่งเสริมการศึกษาเอกชน (สช.)",
+      "year": 2569
+    },
+    {
+      "date": "19 กรกฎาคม 2569",
+      "title": "การอบรมหัวข้อ “Claude AI for Educators เอกสารขอตำแหน่งทางวิชาการที่ค้างคามาเป็นปี เริ่มต้นภายในวันเดียวด้วย Claude AI” รุ่นที่ 2",
+      "year": 2569
+    },
+    {
+      "date": "18 กรกฎาคม 2569",
+      "title": "การอบรมหัวข้อ “Claude AI for Educators เอกสารขอตำแหน่งทางวิชาการที่ค้างคามาเป็นปี เริ่มต้นภายในวันเดียวด้วย Claude AI” รุ่นที่ 1",
+      "year": 2569
+    },
+    {
+      "date": "16-17 กรกฎาคม 2569",
+      "title": "การใช้ AI Agent และ AI Automation เพื่อเพิ่มประสิทธิภาพในการเรียนการสอนและการทำงาน วิทยาลัยแพทยศาสตร์พระมงกุฎเกล้า",
+      "year": 2569
+    },
+    {
+      "date": "16 กรกฎาคม 2569",
+      "title": "การอบรมในหัวข้อ “การสร้างเกม AR ด้วยปัญญาประดิษฐ์”",
+      "year": 2569
+    },
+    {
+      "date": "13 กรกฎาคม 2569",
+      "title": "การใช้ AI เพื่อเพิ่มประสิทธิภาพในการทำงานสำหรับบุคลากรสายปฏิบัติการ คณะเภสัชศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ องครักษ์",
+      "year": 2569
+    },
+    {
+      "date": "12 กรกฎาคม 2569",
+      "title": "โครงการพัฒนาศักยภาพบุคลากรด้านดิจิทัล สถาบันอาชีวศึกษาภาคกลาง 2",
+      "year": 2569
+    },
+    {
+      "date": "11 กรกฎาคม 2569",
+      "title": "การอบรมหัวข้อ “การใช้ AI เปลี่ยนข้อมูลให้เล่าเรื่องใน 1 วัน รุ่นที่ 1”",
+      "year": 2569
+    },
+    {
+      "date": "8 กรกฎาคม 2569",
+      "title": "การอบรมใน \"โครงการ Reskill Upskill บุคลากรคณะเทคโนโลยีและนวัตกรรมผลิตภัณฑ์การเกษตร\" มหาวิทยาลัยศรีนครินทรวิโรฒ องครักษ์",
+      "year": 2569
+    },
+    {
+      "date": "4-6 กรกฎาคม 2569",
+      "title": "โครงการพัฒนานวัตกรรมและทักษะผู้ประกอบการอาชีวศึกษายุคใหม่ด้วยปัญญาประดิษฐ์ ณ โรงแรมแกรนด์ราชพฤกษ์",
+      "year": 2569
+    },
+    {
+      "date": "30 มิถุนายน 2569",
+      "title": "“การใช้ AI FOR SAFETY : สร้างสื่อและบริหารงานความปลอดภัย”",
+      "year": 2569
+    },
+    {
+      "date": "27-28 มิถุนายน 2569",
+      "title": "โครงการนิเทศติดตามผลการจัดการศึกษาโรงเรียนในสังกัดองค์การบริหารส่วนจังหวัดพิษณุโลก",
+      "year": 2569
+    },
+    {
+      "date": "24 มิถุนายน 2569",
+      "title": "การอบรมหัวข้อ “Genimi & App Script วชิรพยาบาล",
+      "year": 2569
+    },
+    {
+      "date": "23 มิถุนายน 2569",
+      "title": "การอบรมเชิงปฏิบัติการ “การยกระดับการจัดการความรู้ด้วย Generative AI” มหาวิทยาลัยราชภัฏสวนสุนันทา และระบบ Online",
+      "year": 2569
+    },
+    {
+      "date": "19 มิถุนายน 2569",
+      "title": "การอบรมหัวข้อ \"AI Creator : ประมวลผลไอเดีย สร้างสรรค์สื่อสู้ยาเสพติด\" ภายใต้โครงการเครือข่ายผู้นำเชิงสร้างสรรค์ เพื่ออุดมศึกษาปลอดยาเสพติด ณ บ้านไม้รีสอร์ท จังหวัดสมุทรสงคราม",
+      "year": 2569
+    },
+    {
+      "date": "18 มิถุนายน 2569",
+      "title": "การอบรมหัวข้อ “การใช้ AI เพื่อเพิ่มประสิทธิภาพในการทำงาน สำหรับบุคลากรสายปฏิบัติการระดับหัวหน้างาน” มหาวิทยาลัยศรีนครินทรวิโรฒ ประสานมิตร",
+      "year": 2569
+    },
+    {
+      "date": "12 มิถุนายน 2569",
+      "title": "การอบรมเชิงปฏิบัติการพัฒนาการจัดการเรียนรู้ยุคใหม่ด้วยเทคโนโลยีดิจิทัลที่ทันสมัย การอบรมหลักสูตรที่ 5 : Professional AI Talent Development พัฒนาบุคลากรด้านปัญญาประดิษฐ์ (AI) สำหรับข้าราชการครูและบุคลากรทางการศึกษา สำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน (สพฐ.)",
+      "year": 2569
+    },
+    {
+      "date": "12 มิถุนายน 2569",
+      "title": "การอบรมหัวข้อ Generative AI: Transforming the Future of Work คณะบริหารธุรกิจและการบัญชี มหาวิทยาลัยขอนแก่น",
+      "year": 2569
+    },
+    {
+      "date": "11 มิถุนายน 2569",
+      "title": "AI for Education: ยกระดับสื่อการสอนวิทย์-คณิต-เทคโนโลยีสู่คลิปสั้นสุดล้ำ จัดโดย สถาบันส่งเสริมการสอนวิทยาศาสตร์และเทคโนโลยี (สสวท.)",
+      "year": 2569
+    },
+    {
+      "date": "9 มิถุนายน 2569",
+      "title": "การอบรมเชิงปฏิบัติการเพื่อยกระดับการจัดการเรียนรู้แห่งอนาคต ของสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาขอนแก่น",
+      "year": 2569
+    },
+    {
+      "date": "7 มิถุนายน 2569",
+      "title": "การบรรยายเรื่อง \"AI กับอนาคตวิชาชีพดิจิทัล: การประยุกต์ใช้ AI อย่างสร้างสรรค์และมีจริยธรรม \" ในงานปัจฉิมนิเทศ ปีการศึกษา 2568 คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยธนบุรี",
+      "year": 2569
+    },
+    {
+      "date": "6 มิถุนายน 2569",
+      "title": "การอบรมเชิงปฏิบัติการโครงการพัฒนาศักยภาพบุคคลเพื่อความเป็นเลิศด้านดิจิทัล เรื่อง “Smart Teachers in the Digital Era” ศูนย์พัฒนาศักยภาพบุคคลเพื่อความเป็นเลิศ (HCEC) โรงเรียนสตรีวิทยา 2 ในพระราชูปถัมภ์ฯ",
+      "year": 2569
+    },
+    {
+      "date": "1–2 มิถุนายน 2569",
+      "title": "การอบรมโครงการพัฒนาศักยภาพบุคลากรสายวิชาการ โมดูลที่ 3 เรื่อง \"การประยุกต์ใช้เทคโนโลยีดิจิทัลและปัญญาประดิษฐ์ในการจัดการเรียนรู้ออนไลน์สำหรับอาจารย์ มหาวิทยาลัยมหาจุฬาลงกรณราชวิทยาลัย วิทยาเขตขอนแก่น",
+      "year": 2569
+    },
+    {
+      "date": "30 พฤษภาคม 2569",
+      "title": "หลักสูตร “การใช้ AI FOR SAFETY : สร้างสื่อและบริหารงานความปลอดภัย” สำหรับเจ้าหน้าที่ความปลอดภัยในโรงงาน รุ่นที่ 8",
+      "year": 2569
+    },
+    {
+      "date": "25-26 พฤษภาคม 2569",
+      "title": "การอบรมออนไลน์เชิงปฏิบัติการ “จัดการองค์ความรู้ด้วย Notebook LM และ Gemini” สำหรับบุคลากรสำนักงานปลัดกระทรวงแรงงาน",
+      "year": 2569
+    },
+    {
+      "date": "23-24 พฤษภาคม 2569",
+      "title": "โครงการอบรมเชิงปฏิบัติการ การใช้งานปัญญาประดิษฐ์ (Artificial Intelligence : AI) ในงานสุขภาพดิจิทัล เพื่อเพิ่มประสิทธิภาพในการบริหารจัดการข้อมูลสุขภาพและยกระดับบริการผู้ป่วย ของโรงพยาบาลพะเยา",
+      "year": 2569
+    },
+    {
+      "date": "18-20 พฤษภาคม 2569",
+      "title": "โครงการพัฒนาบุคลากรด้านเทคโนโลยีดิจิทัลสื่อนวัตกรรมการศึกษา หลักสูตร Generative AI ในการสร้างสื่อการสอนและการวิเคราะห์ข้อมูลสำหรับข้าราชการครูและบุคลากรทางการศึกษา ของกรมส่งเสริมการเรียนรู้ภาคใต้",
+      "year": 2569
+    },
+    {
+      "date": "17 พฤษภาคม 2569",
+      "title": "การอบรมออนไลน์การจัดการเรียนการสอนและการจัดงานเอกสารด้วยปัญญาประดิษฐ์",
+      "year": 2569
+    },
+    {
+      "date": "13 พฤษภาคม 2569",
+      "title": "โครงการส่งเสริมนักศึกษาเพื่องานวิจัยและนวัตกรรม ผ่านกิจกรรม FORGE the PATH กิจกรรมสำหรับนักศึกษาที่มุ่งพัฒนาทักษะด้านงานวิจัย การคิดเชิงนวัตกรรม และการต่อยอดไอเดียสู่ผลงานที่นำไปใช้ได้จริง",
+      "year": 2569
+    },
+    {
+      "date": "10 พฤษภาคม 2569",
+      "title": "การอบรมเชิงปฏิบัติการยกระดับครูสู่ผู้นำการเรียนรู้ดิจิทัลด้วยพลังแห่งปัญญาประดิษ์ฐและนวัตกรรม (Digital Learning & AI Empowerment for Teacher)",
+      "year": 2569
+    },
+    {
+      "date": "7-8 พฤษภาคม 2569",
+      "title": "การอบรมเชิงปฏิบัติการ การพัฒนาทักษะ AI For Educators ในการยกระดับการสอนสร้างสรรค์คอนเทนต์ และการบริหารจัดการห้องเรียนยุคดิจิทัล",
+      "year": 2569
+    },
+    {
+      "date": "5 พฤษภาคม 2569",
+      "title": "การอบรมเชิงปฏิบัติการ Notebook LM และ Gemini ใช้ในการสร้างแผนการสอน สื่อการสอนและยกระดับ ครูผู้สอน ให้มีความรู้ ความสามารถ ในการใช้ AI อย่างมีคุณภาพ ของวิทยาลัยเทคโนโลยีหมู่บ้านครู",
+      "year": 2569
+    },
+    {
+      "date": "30 เมษายน 2569",
+      "title": "การอบรมในหลักสูตร การใช้ Generative AI เพื่อประสิทธิภาพการทำงานของพนักงานยุคใหม่ บริษัท ยูทิลิตี้ บิสิเนส อัลลายแอนซ์ จำกัด มหาชน (โรงควบคุมคุณภาพน้ำดินแดง)",
+      "year": 2569
+    },
+    {
+      "date": "29 เมษายน 2569",
+      "title": "การอบรมหัวข้อ Game-Based Learning และ Gamification: เปลี่ยนบทเรียนให้สนุกแบบเกมด้วย AI คณะพยาบาลศาสตร์ มหาวิทยาลัยมหิดล",
+      "year": 2569
+    },
+    {
+      "date": "28 เมษายน 2569",
+      "title": "การสร้าง AI Agent เพื่อการสื่อสารและการบริการลูกค้า",
+      "year": 2569
+    },
+    {
+      "date": "25 เมษายน 2569",
+      "title": "การอบรมพัฒนาบุคลากรของคุณให้ก้าวทันโลก Generative AI ด้วย Microsoft Copilot! ในงาน Girls in ICT Day",
+      "year": 2569
+    },
+    {
+      "date": "22 เมษายน 2569",
+      "title": "การใช้งานโปรแกรม Excel นักศึกษา ภาควิชาวิศวกรรมคอมพิวเตอร์ มหาวิทยาลัยศรีนคริทรวิโรฒองครักษ์",
+      "year": 2569
+    },
+    {
+      "date": "21 เมษายน 2569",
+      "title": "โครงการอบรมหัวข้อ \"การประยุกต์ใช้ปัญญาประดิษฐ์ (AI) สำหรับการจัดการเรียนการสอนอาชีวศึกษา\"",
+      "year": 2569
+    },
+    {
+      "date": "20 เมษายน 2569",
+      "title": "หลักสูตรนายทหารการเงินชั้นนายร้อย หัวข้อเรื่อง \"เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "year": 2569
+    },
+    {
+      "date": "7-9 เมษายน 2569",
+      "title": "การอบรมเชิงปฏิบัติการ หลักสูตร การจัดการเรียนรู้ผ่านแพลตฟอร์ม DOLEdemy และเทคนิคการสอนออนไลน์ ของ กรมส่งเสริมการเรียนรู้ (สกร.) กระทรวงศึกษาธิการ",
+      "year": 2569
+    },
+    {
+      "date": "1-2 เมษายน 2569",
+      "title": "สอศ. ยกระดับครูอาชีวศึกษาเอกชน สู่ยุค AI เพื่อการจัดการเรียนรู้แห่งอนาคต",
+      "year": 2569
+    },
+    {
+      "date": "31 มีนาคม 2569",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับเจ้าหน้าที่ความปลอดภัย (จป.)",
+      "year": 2569
+    },
+    {
+      "date": "30 มีนาคม 2569",
+      "title": "การอบรมหัวข้อ \"AI เพื่อพัฒนาทักษะเพิ่มประสิทธิภาพการทำงาน\" ส่วนการคลัง ฝ่ายบริหารข้อมูลทรัพยากรและฝ่ายจัดการทรัพย์สิน สำนักงานอธิการบดี มหาวิทยาลัยศรีนครินทรวิโรฒ",
+      "year": 2569
+    },
+    {
+      "date": "25-27 มีนาคม 2569",
+      "title": "การประชุมเชิงปฏิบัติการ การพัฒนาสมรรถนะครูอาชีวศึกษาเอกชนด้วยนวัตกรรมปัญญาประดิษฐ์เพื่อการจัดการเรียนรู้แห่งอนาคต ภายใต้หัวข้อ \"ยกระดับครูอาชีวศึกษาเอกชนสู่การจัดการเรียนรู้แห่งอนาคตด้วย AI\"",
+      "year": 2569
+    },
+    {
+      "date": "24 มีนาคม 2569",
+      "title": "โครงการอบรมเชิงปฏิบัติการ Generative AI of everything สาขาเทคโนโลยีดิจิทัล (วิชาเอกเทคโนโลยีสารสนเทศ) คณะเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฎเทพสตรี",
+      "year": 2569
+    },
+    {
+      "date": "23 มีนาคม 2569",
+      "title": "การอบรมเชิงปฏิบัติการห้วข้อ “การสร้าง Dashboard ด้วย Google Looker Studio”",
+      "year": 2569
+    },
+    {
+      "date": "19-20 มีนาคม 2569",
+      "title": "โครงการพัฒนาครูและบุคลากรทางการศึกษาเพื่อพัฒนาคุณภาพผู้เรียนในสังกัด อบจ.พิษณุโลก หัวข้อ \"การประยุกต์ใช้ Generative AI และเทคโนโลยีดิจิทัลเพื่อยกระดับการจัดการเรียนการสอน\"",
+      "year": 2569
+    },
+    {
+      "date": "18 มีนาคม 2569",
+      "title": "การอบรมหัวข้อ \"เพิ่มศักยภาพการทำงานด้วยการใช้ข้อมูล เรื่อง การสร้างแดชบอร์ดเชิงวิเคราะห์และการใช้ฟังก์ชันขั้นสูงใน Looker Studio\" คณะแพทยศาสตร์วชิรพยาบาล มหาวิทยาลัยนวมินทราธิราช",
+      "year": 2569
+    },
+    {
+      "date": "17 มีนาคม 2569",
+      "title": "การอบรมเชิงปฏิบัติการ หัวข้อ ยกระดับทักษะเทคโนโลยีดิจิทัลและการประยุกต์ใช้ AI สำหรับบุคลากรสำนักงานอธิการบดี (SWU OP Smart People: Digital Mindset & AI for Growth)",
+      "year": 2569
+    },
+    {
+      "date": "13 มีนาคม 2569",
+      "title": "การอบรมเชิงปฏิบัติการด้าน AI เพื่อการศึกษา ได้รับเกียรติเป็นวิทยากรบรรยายและจัดกิจกรรม Workshop เรื่องการใช้ AI เพื่อสร้างสื่อการสอนสำหรับครู ให้แก่นักศึกษาชั้นปีที่ 3 สาขาวิทยาศาสตร์ทั่วไป คณะครุศาสตร์ มหาวิทยาลัยราชภัฏสวนสุนันทา",
+      "year": 2569
+    },
+    {
+      "date": "12 มีนาคม 2569",
+      "title": "การอบรมใน หลักสูตรการอบรม: \"การใช้เทคโนโลยีปัญญาประดิษฐ์ (AI) เพื่อสนับสนุนการทำงานและการสื่อสารองค์กร\"",
+      "year": 2569
+    },
+    {
+      "date": "11 มีนาคม 2569",
+      "title": "การอบรม AI Skills for Everyone สำหรับครูและนักเรียนนักศึกษาอาชีวศึกษา",
+      "year": 2569
+    },
+    {
+      "date": "9-10 มีนาคม 2569",
+      "title": "โครงการอบรมเชิงปฏิบัติการ AI for Teachers ของโรงเรียนเมืองคง จ.นครราชสีมา",
+      "year": 2569
+    },
+    {
+      "date": "31 มกราคม 2569 1 กุมภาพันธ์ 2569",
+      "title": "Clip Media: สร้างสื่อการสอนด้วย AI อย่างมืออาชีพ Clip Basic – พื้นฐานการสร้างสื่อด้วย AI",
+      "year": 2569
+    },
+    {
+      "date": "13 กุมภาพันธ์ 2569",
+      "title": "การอบรมเชิงปฏิบัติการ การใช้ Microsoft Excel ในการทำงาน ในโครงการเตรียมฝึกประสบการณ์วิชาชีพ นักศึกษาคณะมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยราชภัฏสวนสุนันทา",
+      "year": 2569
+    },
+    {
+      "date": "12 กุมภาพันธ์ 2569",
+      "title": "การอบรมหลักสูตร Canva AI Advanced สร้างคอนเทนต์เหนือชั้นด้วยพลัง AI ของ สสวท.",
+      "year": 2569
+    },
+    {
+      "date": "11 กุมภาพันธ์ 2569",
+      "title": "การอบรม AI Skills for Everyone สำหรับครูและนักเรียนนักศึกษาอาชีวศึกษา",
+      "year": 2569
+    },
+    {
+      "date": "11 กุมภาพันธ์ 2569",
+      "title": "การอบรมการสร้างสื่อวิดีโอด้วย AI สำหรับครูและนักเรียนนักศึกษาอาชีวศึกษา",
+      "year": 2569
+    },
+    {
+      "date": "9 กุมภาพันธ์ 2569",
+      "title": "การอบรมเพิ่มศักยภาพการทำงานด้วยการใช้ข้อมูล เรื่องพื้นฐานการจัดการและเตรียมข้อมูลด้วย Microsoft Excel เพื่อสร้างฐานข้อมูลที่มีคุณภาพ ของคณะแพทยศาสตร์วชิรพยาบาล",
+      "year": 2569
+    },
+    {
+      "date": "6 กุมภาพันธ์ 2569",
+      "title": "โครงการอบรมเชิงปฏิบัติการ Data Driven Organization Transformation ยกระดับการบริหารจัดการวิเคราะห์ข้อมูลองค์กรด้วยเทคโนโลยีดิจิทัลและปัญญาประดิษฐ์ โรงพยาบาลเสาไห้เฉลิมพระเกียรติ 80 พรรษา",
+      "year": 2569
+    },
+    {
+      "date": "5 กุมภาพันธ์ 2569",
+      "title": "การอบรม AI Skills for Everyone สำหรับครูและนักเรียนนักศึกษาอาชีวศึกษา",
+      "year": 2569
+    },
+    {
+      "date": "4 กุมภาพันธ์ 2569",
+      "title": "การอบรมการใช้งาน Generative AI เพื่อบุคลากรสายสนันสนุน คณะกายภาพบำบัด มหาวิทยาลัยศรีนครินทรวิโรฒ",
+      "year": 2569
+    },
+    {
+      "date": "2 กุมภาพันธ์ 2569",
+      "title": "โครงการสัมมนาการตลาด “คอนเทนต์ปังดังทั่วโซเชียล”",
+      "year": 2569
+    },
+    {
+      "date": "30 มกราคม 2569",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับเจ้าหน้าที่ความปลอดภัย (จป.)",
+      "year": 2569
+    },
+    {
+      "date": "21 มกราคม 2569",
+      "title": "อบรมเชิงปฏิบัติการด้านการใช้งาน AI เพื่อช่วยเพิ่มประสิทธิภาพการสอน วิทยาลัยสัตวแพทยศาสตร์อัครราชกุมารี มหาวิทยาลัยวลัยลักษณ์",
+      "year": 2569
+    },
+    {
+      "date": "18 มกราคม 2569",
+      "title": "การอบรมหัวข้อ AI for Learning โรงเรียนสุราษฎร์ธานี สำหรับนักเรียนชั้นมันธยมศึกษาปีที่ 1-3",
+      "year": 2569
+    },
+    {
+      "date": "14-15 มกราคม 2569",
+      "title": "การอบรมหลักสูตร AI Visual Impact สำหรับผู้ปฏิบัติการ Non-IT สรรพากรภาค 6",
+      "year": 2569
+    },
+    {
+      "date": "10 มกราคม 2569",
+      "title": "AI and Botnoi Voice สอนสร้าง Animation สื่อการสอนให้มีชีวิต",
+      "year": 2569
+    },
+    {
+      "date": "29 ธันวาคม 2568",
+      "title": "Innovating Nursing Education for Lifelong Learning",
+      "year": 2568
+    },
+    {
+      "date": "28 ธันวาคม 2568",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับเจ้าหน้าที่ความปลอดภัย (จป.)",
+      "year": 2568
+    },
+    {
+      "date": "26 ธันวาคม 2568",
+      "title": "AI for Work ของบริษัท SCML",
+      "year": 2568
+    },
+    {
+      "date": "24-25 ธันวาคม 2568",
+      "title": "โครงการอบรมนวัตกรรม AI สำหรับการสร้างสื่อการสอนสำนักงานส่งเสริมการเรียนรู้ประจำจังหวัดระยอง",
+      "year": 2568
+    },
+    {
+      "date": "22 ธันวาคม 2568",
+      "title": "Train the Trainer: AI for Productivity with Microsoft Copilot สำหรับวิทยากรของกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน",
+      "year": 2568
+    },
+    {
+      "date": "20 ธันวาคม 2568",
+      "title": "AI สำหรับจัดการเรียนรู้ในชั้นเรียน Module A1 และ A2",
+      "year": 2568
+    },
+    {
+      "date": "17-19 ธันวาคม 2568",
+      "title": "โครงการกลยุทธ์การสื่อสารประชาสัมพันธ์ภายใต้แบรนด์มหาวิทยาลัยเทคโนโลยีราชมงคลศรีวิชัย ( RUTS )",
+      "year": 2568
+    },
+    {
+      "date": "15 ธันวาคม 2568",
+      "title": "EXCEL FOR EDUCATORS",
+      "year": 2568
+    },
+    {
+      "date": "11-12 ธันวาคม 2568",
+      "title": "อบรมเชิงปฏิบัติการ การประยุกต์ใช้ Python (ผ่าน Colab)และสร้างระบบงานอัตโนมัติด้วย n8n สำหรับอาจารย์มหาวิทยาลัยราชภัฎนครศรีธรรมราช",
+      "year": 2568
+    },
+    {
+      "date": "8 ธันวาคม 2568",
+      "title": "AI for Education CRA",
+      "year": 2568
+    },
+    {
+      "date": "4 ธันวาคม 2568",
+      "title": "การนำ AI มาใช้เพื่อเพิ่มประสิทธิภาพการทำงาน สำหรับนักบริหารมหาวิทยาลัยสายปฏิบัติการระดับสูง",
+      "year": 2568
+    },
+    {
+      "date": "1 ธันวาคม 2568",
+      "title": "AI for Productivity with Microsoft Copilot สำหรับกรมพัฒนาฝีมือแรงงาน",
+      "year": 2568
+    },
+    {
+      "date": "29 พฤศจิกายน 2568",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับเจ้าหน้าที่ความปลอดภัย (จป.)",
+      "year": 2568
+    },
+    {
+      "date": "28 พฤศจิกายน 2568",
+      "title": "AI for Teachers - อาชีวะ : Module A1 และ A2",
+      "year": 2568
+    },
+    {
+      "date": "27 พฤศจิกายน 2568",
+      "title": "AI for Productivity with Microsoft Copilot สำหรับกรมพัฒนาฝีมือแรงงาน",
+      "year": 2568
+    },
+    {
+      "date": "24 พฤศจิกายน 2568",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับเจ้าหน้าที่ความปลอดภัย (จป.)",
+      "year": 2568
+    },
+    {
+      "date": "21 พฤศจิกายน 2568",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับบริษัท MSIG",
+      "year": 2568
+    },
+    {
+      "date": "20 พฤศจิกายน 2568",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับหัวหน้างานบริษัทเอกชน",
+      "year": 2568
+    },
+    {
+      "date": "8-9 พฤศจิกายน 2568",
+      "title": "โครงการ AI for Teachers การสร้างคลิปด้วย Generative AI",
+      "year": 2568
+    },
+    {
+      "date": "7 พฤศจิกายน 2568",
+      "title": "วิทยากรบรรยายการใช้ Generative AI สำหรับสมาคมธนาคารไทย",
+      "year": 2568
+    },
+    {
+      "date": "29 ตุลาคม 2568",
+      "title": "วิทยากรบรรยาย Private Group เรื่อง การสร้าง Workflow Automation ด้วยโปรแกรม n8n สำหรับผู้บริหารของบริษัทเอกชน (สปป.ลาว)",
+      "year": 2568
+    },
+    {
+      "date": "28 ตุลาคม 2568",
+      "title": "บรรยายพิเศษในรายวิชา การจัดการธุรกิจด้านดิจิทัลอาร์ต ให้กับนักศึกษาสาขาวิชาคอมพิวเตอร์อาร์ต คณะดิจิทัลอาร์ต มหาวิทยาลัยรังสิต",
+      "year": 2568
+    },
+    {
+      "date": "8, 15, 25 สิงหาคม 3 ตุลาคม 2568",
+      "title": "การใช้งานโปรแกรม Microsoft Excel เพื่อการทำงานอย่างมืออาชีพ สำหรับนักศึกษาคณะมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยราชภัฏสวนสุนันทา",
+      "year": 2568
+    },
+    {
+      "date": "17, 20-22 ตุลาคม 2568",
+      "title": "โครงการความร่วมมือระหว่าง Microsoft, สสวท., สพฐ. และ ETDA เพื่อส่งเสริมทักษะด้านปัญญาประดิษฐ์ (AI) ให้กับข้าราชการครูทั่วประเทศไทย พร้อมสนับสนุนการเรียนรู้และการนำ AI ไปใช้ในการจัดการเรียนการสอนอย่างสร้างสรรค์และปลอดภัย",
+      "year": 2568
+    },
+    {
+      "date": "16 ตุลาคม 2568",
+      "title": "การอบรมการใช้งานสำหรับเจ้าหน้าที่ความปลอดภัย (จป.)",
+      "year": 2568
+    },
+    {
+      "date": "14-15 ตุลาคม 2568",
+      "title": "โครงการอบรมเชิงปฏิบัติการ “การตัดต่อวิดีโอด้วย AI และ CapCut เพื่อการเรียนการสอนและการประชาสัมพันธ์” ณ วิทยาลัยเกษตรและเทคโนโลยีสิงห์บุรี",
+      "year": 2568
+    },
+    {
+      "date": "1 ตุลาคม 2568",
+      "title": "โครงการพัฒนาคุณภาพการศึกษาและท้องถิ่น ปีงบประมาณ 2568 หัวข้อ “การพัฒนาเกมดิจิทัลเพื่อลดช่องว่างทางการศึกษา” ณ โรงเรียนวัดสามขาว",
+      "year": 2568
+    },
+    {
+      "date": "25 กันยายน 2568",
+      "title": "โครงการพัฒนาคุณภาพการศึกษาและท้องถิ่น ปีงบประมาณ 2568 หัวข้อ “การพัฒนาเกมดิจิทัลเพื่อลดช่องว่างทางการศึกษา” ณ โรงเรียนบ้านหลังเขา",
+      "year": 2568
+    },
+    {
+      "date": "24 กันยายน 2568",
+      "title": "โครงการพัฒนาคุณภาพการศึกษาและท้องถิ่น ปีงบประมาณ 2568 หัวข้อ “การพัฒนาเกมดิจิทัลเพื่อลดช่องว่างทางการศึกษา” ณ โรงเรียนวัดท่าน้ำตื้น",
+      "year": 2568
+    },
+    {
+      "date": "5,12,19 กันยายน 2568",
+      "title": "การใช้งานโปรแกรม Microsoft Excel เพื่อการทำงานอย่างมืออาชีพ สำหรับนักศึกษาราชวิทยาลัยจุฬาภรณ์",
+      "year": 2568
+    },
+    {
+      "date": "10 กันยายน 2568",
+      "title": "โครงการสัมมนานักเรียนนักศึกษาหลังฝึกประสบการณ์/ฝึกอาชีพ “กิจกรรมเสริมสมรรถนะผู้เรียน การประยุกต์ใช้ปัญญาประดิษฐ์ (AI) เพื่อการทำงานในศตวรรษที่ 21",
+      "year": 2568
+    },
+    {
+      "date": "8 กันยายน 2568",
+      "title": "การอบรม Generative AI ให้กับบุคลากรของมหาวิทยาลัยพะเยา",
+      "year": 2568
+    },
+    {
+      "date": "4 กันยายน 2568",
+      "title": "โครงการอบรม \"ผู้บริหารยุคใหม่ R Smart Leader มืออาชีพ รุ่นที่ 3\" ติดอาวุธ AI และ Social Media ก้าวทันดิจิทัล",
+      "year": 2568
+    },
+    {
+      "date": "3 กันยายน 2568",
+      "title": "การอบรม Generative AI ให้กับนักศึกษามหาวิทยาลัยพะเยา",
+      "year": 2568
+    },
+    {
+      "date": "26-27 กรกฎาคม 2-3, 9-10, 23-24, 30-31 สิงหาคม 2568",
+      "title": "โครงการผลิตบัณฑิตพันธุ์ใหม่ การประยกต์ใช้เทคโนโลยีอัจฉริยะเพื่อพัฒนาสื่อการเรียนการสอนดิจิทัล บูรณาการ IoT และ AI สำหรับนวัตกรรมการศึกษา",
+      "year": 2568
+    },
+    {
+      "date": "18-22 สิงหาคม 2568",
+      "title": "โครงการฝึกอบรมเชิงปฏิบัติการพัฒนาสื่อดิจิทัลด้วย AI ในแพลตฟอร์ม Canva เพื่อยกระดับสมรรถนะวิชาชีพอาชีวศึกษา ณ สำนักพัฒนาสมรรถนะครูและบุคลากรอาชีวศึกษา",
+      "year": 2568
+    },
+    {
+      "date": "18-20 กรกฎาคม 2568",
+      "title": "การอบรมการประยุกต์ใช้ปัญญาประดิษฐ์เพื่อพัฒนาสื่อการเรียนการสอนในศตวรรษที่ 21 ณ สำนักพัฒนาสมรรถนะครูและบุคลากรทางอาชีวศึกษา",
+      "year": 2568
+    },
+    {
+      "date": "4 กรกฎาคม 2568",
+      "title": "กาบอรมเชิงปฏิบัติการการใช้ Generative AI สำหรับนักเรียนแผนกวิชาเทคโนโลยีธุรกิจดิจิทัล วิทยาลัยการอาชีพชัยบาดาล จังหวัดลพบุรี",
+      "year": 2568
+    },
+    {
+      "date": "2-3 กรกฎาคม 2568",
+      "title": "การสร้างสื่อราชการทันสมัย เข้าใจง่าย ดูน่าสนใจ ด้วย \"Application Canva\" (Canva for Government) สำหรับข้าราชการและบุคลากรของสํานักงานปลัดกระทรวงแรงงาน",
+      "year": 2568
+    },
+    {
+      "date": "30 มิถุนายน 2568",
+      "title": "กาบอรมเชิงปฏิบัติการด้านการพัฒนาสื่อการเรียนรู้ด้วยเทคโนโลยี AI เพื่อห้องเรียนยุคใหม่ โรงเรียนวัดเขมาภิรตาราม",
+      "year": 2568
+    },
+    {
+      "date": "27 มิถุนายน 2568",
+      "title": "โครงการปฐมนิเทศข้าราชการใหม่เขตสุขภาพที่ ๕ หลักสูตรต้นกล้าข้าราชการ หัวข้อ “เทคโนโลยีดิจิทัลเพื่อการทำงานภาครัฐ” วิทยาลัยพยาบาลบรมราชชนนี สุพรรณบุรี คณะพยาบาลศาสตร์ สถาบันพระบรมราชชนก",
+      "year": 2568
+    },
+    {
+      "date": "23 มิถุนายน 2568",
+      "title": "การอบรมหลักสูตร AI Skills for Everyone ณ Siam paragon",
+      "year": 2568
+    },
+    {
+      "date": "18–20 มิถุนายน 2568",
+      "title": "การอบรมเชิงปฏิบัติการพัฒนาศักยภาพบุคลากรด้านเทคโนโลยีดิจิทัลของกรมส่งเสริมการเรียนรู้หลักสูตร Content Creator ด้วย AI",
+      "year": 2568
+    },
+    {
+      "date": "16 มิถุนายน 2568",
+      "title": "การอบรมหลักสูตร AI Skills for Everyone สำหรับสำนักงานปลัดกระทรวงแรงงาน",
+      "year": 2568
+    },
+    {
+      "date": "13 มิถุนายน 2568",
+      "title": "การอบรมหลักสูตร AI skills for everyone สำหรับสำนักงานประกันสังคม กระทรวงแรงงาน",
+      "year": 2568
+    },
+    {
+      "date": "12 มิถุนายน 2568",
+      "title": "การอบรมหลักสูตร AI Skills for Business Professionals สำหรับ",
+      "year": 2568
+    },
+    {
+      "date": "6, 12 มิถุนายน 2568",
+      "title": "การอบรมหลักสูตร AI Skills for Business Professionals",
+      "year": 2568
+    },
+    {
+      "date": "11 มิถุนายน 2568",
+      "title": "การอบรมปฏิบัติการใช้ระบบคลังสื่อเทคโนโลยีดิจิทัล ระดับการศึกษาขั้นพื้นฐาน (OBEC Content Center)",
+      "year": 2568
+    },
+    {
+      "date": "11 มิถุนายน 2568",
+      "title": "กิจกรรมการอบรมหลักสูตรผู้บริหารสาธารณสุขระดับต้น รุ่นที่ 34 หัวข้อเทคนิคการสื่อสารและการนำเสนออย่างมีประสิทธิภาพ วิทยาลัยพยาบาลพระจอมเกล้า จังหวัดเพชรบุรี",
+      "year": 2568
+    },
+    {
+      "date": "10 มิถุนายน 2568",
+      "title": "การอบรมหัวข้อ Microsoft Copilot เพื่อการพัฒนาทักษะ AI แก่ลูกจ้างของผู้ประกอบการ จัดโดยกระทรวงแรงงานร่วมกับบริษัทไมโครซอฟต์ประเทศไทย",
+      "year": 2568
+    },
+    {
+      "date": "7 มิถุนายน 2568",
+      "title": "การอบรมเชิงปฏิบัติการ เรื่องการสร้างแฟ้มสะสมผลงานอิเล็กทรอนิกส์ (e-Portfolio) โรงเรียนด่านมะขามเตี้ยวิทยาคม",
+      "year": 2568
+    },
+    {
+      "date": "29 พฤษภาคม 2568",
+      "title": "การอบรมหลักสูตร AI Skills for Business Professionals",
+      "year": 2568
+    },
+    {
+      "date": "27-28 พฤษภาคม 2568",
+      "title": "การอบรมหลักสูตร Generative AI เพื่อเพิ่มประสิทธิภาพการปฏิบัติงาน IRD รุ่นที่ 1-2 ของสำนักงานสรรพากร",
+      "year": 2568
+    },
+    {
+      "date": "21 พฤษภาคม 2568",
+      "title": "Webinar หัวข้อ AI Power Up ทักษะเอไอ จะเป็นใคร ก็เริ่มต้นได้เหมือนกัน จัดโดย Give Me Five (Thailand) x Microsoft",
+      "year": 2568
+    },
+    {
+      "date": "20 พฤษภาคม 2568",
+      "title": "อบรม Microsoft Copilot ผู้ช่วยอัจฉริยะในงานของคุณ คณะบริหารธุรกิจ มหาวิทยาลัยเชียงใหม่",
+      "year": 2568
+    },
+    {
+      "date": "17 พฤษภาคม 2568",
+      "title": "การอบรมหลักสูตร AI skills for everyone",
+      "year": 2568
+    },
+    {
+      "date": "15 พฤษภาคม 2568",
+      "title": "อบรมโครงการอบรมเชิงปฏิบัติ การประยุกต์ใช้ปัญญาประดิษฐ์ (AI) เพื่อพัฒนาสื่อการเรียนการสอนในศตวรรษที่ 21 ณ โรงเรียนศึกษานารีวิทยา",
+      "year": 2568
+    },
+    {
+      "date": "13-14 พฤษภาคม 2568",
+      "title": "อบรมโครงการอบรมเชิงปฏิบัติการประยุกต์ใช้ AI เพื่อพัฒนาสื่อการเรียนการสอนในศตวรรษที่ 21 ณ วิทยาลัยอาชีวศึกษาออมสินอุปถัมป์",
+      "year": 2568
+    },
+    {
+      "date": "11 พฤษภาคม 2568",
+      "title": "การบรรยายพิเศษของการปรับตัวในสายงานดิจิทัลมีเดียกับยุคของปัญญาประดิษฐ์ AI For Digital Media ณ มหาวิทยาลัยธนบุรี",
+      "year": 2568
+    },
+    {
+      "date": "10 พฤษภาคม 2568",
+      "title": "การอบรมหลักสูตร AI skills for everyone สำหรับผู้นำองค์กรและพนักงานจากบริษัท SMEs",
+      "year": 2568
+    },
+    {
+      "date": "1-2 พฤษภาคม 2568",
+      "title": "อบรมโครงการอบรมเชิงปฏิบัติการประยุกต์ใช้เทคโนโลยี AI ในการจัดการเรียนรู้เพื่อการเรียนรู้เพื่อการเรียนการสอน ประจำปีงบประมาณ พ.ศ. 2568 ณ วิทยาลัยเทคนิคบัวใหญ่",
+      "year": 2568
+    },
+    {
+      "date": "29 เมษายน 2568",
+      "title": "การอบรมหลักสูตร AI skills for everyone สำหรับสภาอุตสาหกรรมการท่องเที่ยวแห่งประเทศไทย",
+      "year": 2568
+    },
+    {
+      "date": "25 เมษายน 2568",
+      "title": "การอบรมหลักสูตร AI skills for everyone สำหรับกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน",
+      "year": 2568
+    },
+    {
+      "date": "2 เมษายน 2568",
+      "title": "โครงการพัฒนาทักษะทางเทคโนโลยีและดิจิทัลสำหรับนักศึกษามนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยราชภัฎสวนสุนันทา เรื่องเทคนิคและการประยุกต์ใช้งานโปรมแกรม Microsoft Excel",
+      "year": 2568
+    },
+    {
+      "date": "31 มีนาคม 2568",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้ปัญญาประดิษฐ์ (AI) เพื่อพัฒนาสื่อการเรียนการสอนในศตวรรษที่ 21 ของวิทยาลัยเทคนิคสิชล จังหวัดนครศรีธรรมราช",
+      "year": 2568
+    },
+    {
+      "date": "26-27 มีนาคม 2568",
+      "title": "การอบรมเชิงปฏิบัติการจัดทำรายงานผลและ Dashboard ด้วยโปรแกรม Looker studio ของวิทยาลัยบริหารธุรกิจและการท่องเที่ยวกรุงเทพ",
+      "year": 2568
+    },
+    {
+      "date": "17-18 มีนาคม 2568",
+      "title": "โครงการอบรมเชิงปฏิบัติการพัฒนาสื่อการเรียนการสอนด้วยปัญญาประดิษฐ์ (AI)",
+      "year": 2568
+    },
+    {
+      "date": "13-14 มีนาคม 2568",
+      "title": "AI for Supporting Modern Education and Research พลิกโฉมการเรียนการสอนและการทำวิจัยด้วยปัญญาประดิษฐ์ ของมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน วิทยาเขตขอนแก่น",
+      "year": 2568
+    },
+    {
+      "date": "8-10 มีนาคม 2568",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้ปัญญาประดิษฐ์ (AI) เพื่อพัฒนาสื่อการเรียนการสอนในศตวรรษที่ ของสำนักพัฒนาบุคลากรทางอาชีวศึกษา",
+      "year": 2568
+    },
+    {
+      "date": "27-28 กุมภาพันธ์ 2568",
+      "title": "โครงการอบรมพัฒนาครู ในการประยุกต์ใช้ AI ในการนำเสนอ Dashboard ในรูปแบบ Data Visualization ของวิทยาลัยเทคนิคลพบุรี",
+      "year": 2568
+    },
+    {
+      "date": "22-23 กุมภาพันธ์ 2568",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้เทคโนโลยีดิจิทัล และปัญญาประดิษฐ์ (AI) เพื่อพัฒนางานวิจัย สถาบันการอาชีวศึกษาภาคกลาง 2",
+      "year": 2568
+    },
+    {
+      "date": "13 กุมภาพันธ์ 2568",
+      "title": "การอบรมหัวข้อ Innovation Supply Chain Management (BI) by Power BI ของบริษัทโฮยา เลนส์ ไทยแลนด์",
+      "year": 2568
+    },
+    {
+      "date": "1 กุมภาพันธ์ 2568",
+      "title": "การอบรมหลักสูตร Train the Trainer: AI skills for everyone สำหรับครูโรงเรียนศรีสุวิช",
+      "year": 2568
+    },
+    {
+      "date": "31 มกราคม 2568",
+      "title": "สัมมนาการตลาด อินฟลูเอน (ไม่เซ็น) เซอร์ ของวิทยาลัยพณิชยการอินทราชัย",
+      "year": 2568
+    },
+    {
+      "date": "30 มกราคม 2568",
+      "title": "การอบรมหัวข้อ Innovation Supply Chain Management (BI) by Power BI ของบริษัทโฮยา เลนส์ ไทยแลนด์",
+      "year": 2568
+    },
+    {
+      "date": "24 มกราคม 2568",
+      "title": "การอบรมเชิงปฏิบัติการ ยกระดับทักษะ Generative AI สถาบันการอาชีวศึกษาภาคกลาง 5 ร่วมกับหอการค้าไทย และบริษัทไมโครซอฟท์ ประเทศไทย",
+      "year": 2568
+    },
+    {
+      "date": "16 มกราคม 2568",
+      "title": "การอบรมหลักสูตร Train the Trainer: AI skills for everyone สำหรับนักศึกษา อาจารย์และบุคลากรของมหาวิทยาลัยสงขลานครินทร์",
+      "year": 2568
+    },
+    {
+      "date": "13 มกราคม 2568",
+      "title": "การอบรมทักษะใหม่ในยุค AI พลิกอนาคตการทำงาน (New Skills in the AI Era: Shaping the Future of Work) ของชมรมสร้างสรรค์นวัตกรรมเพื่อความยั่งยืน",
+      "year": 2568
+    },
+    {
+      "date": "12-13 ธันวาคม 2567 19-20 ธันวาคม 2567",
+      "title": "การอบรมการพัฒนา AI หลักสูตร “Microsoft AI for Everyone” ให้กับผู้บริหารศูนย์ดิจิทัลชุมชน เจ้าหน้าที่ประจำศูนย์ดิจิทัลชุมชน รุ่นที่ 1-4",
+      "year": 2567
+    },
+    {
+      "date": "3 ธันวาคม 2567",
+      "title": "บรรยายสื่อการเรียนรู้เพื่อเผยแพร่บน Social Media เรื่อง AI Skills for Everyone และ AI Skills for Business Professionals ของบริษัทไมโครซอฟท์ ประเทศไทย",
+      "year": 2567
+    },
+    {
+      "date": "15 พฤศจิกายน 2567",
+      "title": "การอบรมหัวข้อ Innovation Supply Chain Management (BI) by Power BI ของบริษัทโฮยา เลนส์ ไทยแลนด์",
+      "year": 2567
+    },
+    {
+      "date": "14 พฤศจิกายน 2567",
+      "title": "Leveraging AI for Teaching Innovation and Research Enhancement ณ มหาวิทยาลัยสยาม",
+      "year": 2567
+    },
+    {
+      "date": "12 พฤศจิกายน 2567",
+      "title": "การอบรม Gen AI สำหรับนักศึกษาคณะแพทยศาสตร์ คณะทันตแพทยศาสตร์ และคณะเภสัชศาสตร์ มหาวิทยาลัยสยาม",
+      "year": 2567
+    },
+    {
+      "date": "8 พฤศจิกายน 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการ การเตรียมความพร้อมนักศึกษาสหกิจศึกษา สำหรับนักศึกษาคณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ ศูนย์หันตรา",
+      "year": 2567
+    },
+    {
+      "date": "29-30 กันยายน 2567",
+      "title": "กิจกรรมเสริมสร้างและพัฒนาสมรรถนะด้านเทคโนโลยีดิจิทัลและปัญญาประดิษฐ์ของบุคลากรสำนักงานศึกษาธิการภาค 17",
+      "year": 2567
+    },
+    {
+      "date": "22-25 กันยายน 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้เทคโนโลยีดิจิทัลและปัญญาประดิษฐ์เพื่อการพัฒนาการเรียนการสอนในศตวรรษที่ 21 รุ่น 4",
+      "year": 2567
+    },
+    {
+      "date": "21 กันยายน 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้เทคโนโลยีดิจิทัลและปัญญาประดิษฐ์ AI สำหรับการนำเสนอ Dashboard รูปแบบ Data Visualization เพื่อพัฒนาการเรียนในศตวรรษที่ 21",
+      "year": 2567
+    },
+    {
+      "date": "19 กันยายน 2567",
+      "title": "โครงการส่งเสริมและพัฒนาศักยภาพกำลังคนอาชีวศึกษาสมรรถนะสูง “การสร้างสื่อการเรียนการสอนด้วยนวัตกรรมปัญญาประดิษฐ์ AI”",
+      "year": 2567
+    },
+    {
+      "date": "13-16 กันยายน 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้เทคโนโลยีดิจิทัลและปัญญาประดิษฐ์เพื่อการพัฒนาการเรียนการสอนในศตวรรษที่ 21 รุ่น 3",
+      "year": 2567
+    },
+    {
+      "date": "1-2 กันยายน 2567",
+      "title": "กิจกรรมเสริมสร้างและพัฒนาสมรรถนะด้านเทคโนโลยีดิจิทัลและปัญญาประดิษฐ์ของบุคลากรสำนักงานศึกษาธิการภาค 18",
+      "year": 2567
+    },
+    {
+      "date": "31 สิงหาคม 2567",
+      "title": "การบรรยายเรื่องเทคโนโลยีดิจิทัลและปัญญาประดิษฐ์สำหรับนิสิตปริญญาโท จุฬาลงกรณ์มหาวิทยาลัย",
+      "year": 2567
+    },
+    {
+      "date": "24-27 สิงหาคม 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้เทคโนโลยีดิจิทัลและปัญญาประดิษฐ์เพื่อการพัฒนาการเรียนการสอนในศตวรรษที่ 21 รุ่น 2",
+      "year": 2567
+    },
+    {
+      "date": "20-23 สิงหาคม 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้เทคโนโลยีดิจิทัลและปัญญาประดิษฐ์เพื่อการพัฒนาการเรียนการสอนในศตวรรษที่ 21 รุ่น 1",
+      "year": 2567
+    },
+    {
+      "date": "13-16 สิงหาคม 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการประยุกต์ใช้เทคโนโลยีดิจิทัลและปัญญาประดิษฐ์เพื่อการพัฒนาสมรรถนะกำลังคนอาชีวศึกษา",
+      "year": 2567
+    },
+    {
+      "date": "2,9 สิงหาคม 2567",
+      "title": "อบรมการทำ Data Visualization ด้วยโปรแกรม Looker Studio ภาควิชาคอมพิวเตอร์ศึกษา คณะครุศาสตร์อุตสาหกรรม มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ",
+      "year": 2567
+    },
+    {
+      "date": "6 กรกฎาคม 2567",
+      "title": "โครงการอบรมหลักสูตรพัฒนาทักษะผู้นำการบริหารด้านการสาธารณสุขปฐมภูมิ ในหัวข้อ AI and Digital Transformation จัดโดยภาควิชาเวชศาสตร์ป้องกันและสัง คณะแพทยศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ",
+      "year": 2567
+    },
+    {
+      "date": "25-27 มิถุนายน 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการพัฒนาสื่อดิจิทัลด้วยเทคโนโลยีความเป็นจริงเสริม (AR : Augmented Reality) สำนักพัฒนาสมรรถนะครูและบุคลากรอาชีวศึกษา สำนักงานคณะกรรมการการอาชีวศึกษา",
+      "year": 2567
+    },
+    {
+      "date": "11-13 มิถุนายน 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการการนำเสนอ Dashboard รูปแบบ Data Visualization ด้วย Google Looker Studio สำนักพัฒนาสมรรถนะครูและบุคลากรอาชีวศึกษา สำนักงานคณะกรรมการการอาชีวศึกษา",
+      "year": 2567
+    },
+    {
+      "date": "16 พฤษภาคม 2567",
+      "title": "โครงการอบรมเชิงปฏิบัติการเทคนิคการใช้ AI เพื่อสนับสนุนการสอนและ งานวิจัย สำหรับบุคลากรคณะศิลปกรรมศาสตร์ มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ",
+      "year": 2567
+    },
+    {
+      "date": "2 พฤษภาคม 2567",
+      "title": "การสร้างสรรค์สื่อการเรียนการสอนและเทคนิคการตัดต่อวิดีโอเพื่อการเรียนรู้",
+      "year": 2567
+    },
+    {
+      "date": "1-2, 19 เมษายน 2567",
+      "title": "โครงการพัฒนาสมรรถนะและทักษาด้านเทคโนโลยีดิจิทัลนักศึกษาคณะมนุษย์ศาสตร์และสังคมศาสตร์",
+      "year": 2567
+    },
+    {
+      "date": "14 มีนาคม 2567",
+      "title": "Multimedia in Education ในโครงการนิเทศพัฒนาทักษะดิจิทัล เพื่อการจัดการเรียนการสอนอาชีวศึกษาสมรรถนะสูง",
+      "year": 2567
+    },
+    {
+      "date": "18 กุมภาพันธ์ 2567",
+      "title": "การประยุกต์ใช้ AI และ Digital Technology เพื่อการบริหารอาชีวศึกษา ภาควิชาบริหารอาชีวศึกษา คณะครุศาสตร์อุตสาหกรรม มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ",
+      "year": 2567
+    },
+    {
+      "date": "6-7 ตุลาคม 2566",
+      "title": "การบรรยายในหลักสูตร Advance Excel ของบริษัท นำเชา (ประเทศไทย) จำกัด",
+      "year": 2566
+    },
+    {
+      "date": "29 เม.ย. – 1 พ.ค. 2566 12-13 กันยายน 2566",
+      "title": "โครงการฝึกอบรมเชิงปฏิบัติการการสร้างสื่อดิจิทัลด้วย Canva สำนักพัฒนาสมรรถนะครูและบุคลากรอาชีวศึกษา สำนักงานคณะกรรมการการอาชีวศึกษา",
+      "year": 2566
+    },
+    {
+      "date": "18-19 สิงหาคม 2566 16-17 กันยายน 2566",
+      "title": "โครงการการพัฒนาทักษะการผลิตสื่อการสอนดิจิทัลด้วย Canva สำหรับครูอาชีวศึกษา จังหวัดลพบุรี",
+      "year": 2566
+    },
+    {
+      "date": "5 กันยายน 2566",
+      "title": "การระดมสมองเพื่อรับฟังความคิดเห็น (Focus Group) ของกิจกรรมขัลเคลื่อน SME ให้ดีเด่น ภายใต้โครงการพัฒนาและประยุกต์ใช้เทคโนโลยีหุ่นยนต์ระบบอัตโนมัติและดิจิทัล โดยสถาบันไฟฟ้าและอิเล็กทรอนิกส์",
+      "year": 2566
+    },
+    {
+      "date": "4 สิงหาคม 2566",
+      "title": "โครงการฝึกอบรมเชิงปฏิบัติการในการนำนวัตกรรมและเทคโนโลยีมาใช้ในการปฏิบัติงานเพื่อเป็นองค์กรสมรรถนะสูง ภายใต้หัวข้อ “การใช้โปรแกรมไมโครซอฟต์เอกเซลขั้นสูงสำหรับการทำงานอย่างมืออาชีพ (Advanced Microsoft Excel for Professionals)” ของสาขาวิชาวิศวกรรมคอมพิวเตอร์ มทรส.",
+      "year": 2566
+    },
+    {
+      "date": "25 กรกฎาคม 2566",
+      "title": "การบรรยายหัวข้อเรื่อง การประยุกต์ใช้เทคโนโลยีดิจิทัลให้เกิดประโยชน์ต่อการเรียนรู้ของผู้เรียนเพื่อการเรียนรู้อย่างสร้างสรรค์ ของหลักสูตรศึกษาศษสตร์บัณฑิต สาขาวิชาการประถมศึกษา คณะครุศาสตร์ มหาวิทยาลัยสวนดุสิต วิทยาเขตสุพรรณบุรี",
+      "year": 2566
+    },
+    {
+      "date": "8-9, 13, 17 มิ.ย. 2566",
+      "title": "โครงการสัมนาพิเศษ หลักสูตร \"การจัดทำสื่อการสอนด้วยโปรแกรม CANVA\" จัดโดยบริษัท ศูนย์เทคโนโลยีไฮเทคอยุธยา จำกัด",
+      "year": 2566
+    },
+    {
+      "date": "21, 28 เม.ย. 2566",
+      "title": "โครงการอบรมทักษะการใช้งานโปรแกรมและแอปพลิเคชันเพื่อการเรียนการสอนให้แก่อาจารย์ผู้สอนของวิทยาลัยวิทยาศาสตร์การแพทย์เจ้าฟ้าจุฬาภรณ์",
+      "year": 2566
+    },
+    {
+      "date": "27 เม.ย. 2566",
+      "title": "โครงการฝึกอบรมเชิงปฏิบัติการในการนำนวัตกรรมและเทคโนโลยีมาใช้ในการปฏิบัติงาน เพื่อเป็นองค์กรสมรรถนะสูง ภายใต้หัวข้อ “Data Visualization พิชิต Mission ขององค์กร” ของสาขาวิชาวิศวกรรมคอมพิวเตอร์ คณะครุศาสตร์อุตสาหกรรม มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ",
+      "year": 2566
+    },
+    {
+      "date": "25 ก.พ.-19 มี.ค. 2566",
+      "title": "โครงการเตรียมความพร้อมก่อนออกสหกิจศึกษาสำหรับนักศึกษา คณะวิทยาศาสตร์ประยุกต์ ปีการศึกษา 2565 มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ",
+      "year": 2566
+    },
+    {
+      "date": "9-11 ก.ย. 2565",
+      "title": "โครงการฝึกอบรมเชิงปฏิบัติการพัฒนาศักยภาพทางด้านดิจิทัล เพื่อขับเคลื่อนสูการศึกษาในศตวรรษที่ 21 ของกลุ่มนวัตกรรมการพัฒนาบุคลากร สำนักพัฒนาสมรรถนะครูและบุคลากรอาชีวศึกษา",
+      "year": 2565
+    },
+    {
+      "date": "3-4 ก.ย. 2565",
+      "title": "โครงการอบรมการจัดทำสื่อการเรียนการสอนด้วย Google Workspace for Education สำหรับครูผู้สอนในศตวรรษที่ 21 ภายใต้หลักสูตรพัฒนาครูและบุคลากรอาชีวศึกษาโดยใช้พื้นที่เป็นฐาน จัดโดย อาชีวศึกษาจังหวัดสมุทรสงคราม",
+      "year": 2565
+    },
+    {
+      "date": "1 ก.ย. 2565",
+      "title": "โครงการฝึกอบรมเชิงปฏิบัติการในการนำนวัตกรรมและเทคโนโลยีมาใช้ในการปฏิบัติงาน เพื่อเป็นองค์กรสมรรถนะสูง ณ กรมป้องกันและบรรเทาสาธารณภัย",
+      "year": 2565
+    },
+    {
+      "date": "28 ส.ค. 2565",
+      "title": "การอบรมเชิงปฏิบัติการ พัฒนาทักษะการใช้เทคโนโลยีจัดการเรียนรู้ของครูต้นแบบ ในการจัดกิจกรรมการเรียนรู้คณิตศาสตร์ ศตวรรษที่ 21 สำหรับนักเรียนระดับมัธยมศึกษาตอนต้น",
+      "year": 2565
+    },
+    {
+      "date": "พ.ค. 2565",
+      "title": "การบรรยายหัวข้อเรื่อง “การทำ Data Visualization โดยใช้ Google Data Studio” โครงการพัฒนา Digital literacy แก่บุคลากรวิทยาลัยวิทยาศาสตร์การแพทย์เจ้าฟ้าจุฬาภรณ์",
+      "year": 2565
+    },
+    {
+      "date": "พ.ค. 2565",
+      "title": "การบรรยายหัวข้อเรื่อง “สุขภาพดียุคดิจิทัล Digital Health and Wellness” ในรายการเรียนเหอะอยากสอน",
+      "year": 2565
+    },
+    {
+      "date": "พ.ค. 2565",
+      "title": "โครงการฝึกอบรมเชิงปฏิบัติการพัฒนาศักยภาพทางด้านดิจิทัลของข้าราชการพลเรือนและบุคลากรอาชีวศึกษา เพื่อขับเคลื่อนสู่การศึกษาในศตวรรษที่ 21",
+      "year": 2565
+    },
+    {
+      "date": "ก.พ.-ม.ค. 2565",
+      "title": "การใช้เทคโนโลยีดิจิทัลเพื่อการศึกษา ในการอบรมเชิงปฏิบัติการฐานสมรรถนะแบบอิงประสบการณ์ ด้วยชุมชนนักปฏิบัติภควันตภาพเพื่อการเปลี่ยนผ่านของศึกษานิเทศก์ดิจิทัล ตามโครงการพัฒนาสมรรถนะศึกษานิเทศก์",
+      "year": 2565
+    },
+    {
+      "date": "ต.ค. 2564",
+      "title": "โครงการ Media Medee ของคณะครุศาสตร์อุตสาหกรรม มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
+      "year": 2564
+    },
+    {
+      "date": "ต.ค. 2564",
+      "title": "โครงการอบรมพัฒนานวัตกรรมวิจัยทางการศึกษา เพื่อสร้างนวัตกรรมการเรียนการสอน โรงเรียนคลองสอง (เสวตสมบูรณ์อุปถัมภ์)",
+      "year": 2564
+    },
+    {
+      "date": "ก.ย. 2564",
+      "title": "กิจกรรมการบรรยาย หัวข้อ Advanced Microsoft Excel for Business Professionals ของมหาวิทยาลัยราชภัฏสวนสุนันทา",
+      "year": 2564
+    },
+    {
+      "date": "ส.ค. 2564",
+      "title": "งานเสวนาแลกเปลี่ยนเรียนรู้ หัวข้อ สอบออนไลน์ (Online Exam Proctoring) ร่วมกับเครื่องมือคุมสอบยังไงให้ปัง!! ในรายการ MADOO COMEDU ของภาควิชาคอมพิวเตอร์ศึกษา มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ",
+      "year": 2564
+    },
+    {
+      "date": "มิ.ย. 2564",
+      "title": "โครงการอบรมพัฒนาทักษะครูอาชีวศึกษาด้านการจัดการเรียนการสอนออนไลน์ สำนักงานคณะกรรมการ การอาชีวศึกษา วิทยาลัยเทคนิคมีนบุรี",
+      "year": 2564
+    },
+    {
+      "date": "ก.ค.-ธ.ค. 2563",
+      "title": "โครงการ Webinar เรื่อง Educational Technology ของราชวิทยาลัยจุฬาภรณ์",
+      "year": 2563
+    },
+    {
+      "date": "พ.ย. 2563",
+      "title": "โครงการผลิตและพัฒนาสื่อนวัตกรรมเพื่อสนับสนุนการแก้ไขปัญหาการขาดแคลนครู ในโรงเรียนขนาดเล็ก ณ มหาวิทยาลัยราชภัฎลพบุรี",
+      "year": 2563
+    },
+    {
+      "date": "ส.ค. 2563",
+      "title": "โครงการพัฒนาอาจารย์มืออาชีพ กิจกรรมที่ 3 พัฒนาทักษะการจัดการเรียนรู้เน้นการสร้างบัณฑิต มืออาชีพ",
+      "year": 2563
+    },
+    {
+      "date": "มิ.ย. 2563",
+      "title": "โครงการผลิตครูเพื่อพัฒนาท้องถิ่น ปีการศึกษา 2562 ผ่านโปรแกรม Zoom Cloud Meetings ณ ครุศาสตร์ มหาวิทยาลัยราชภัฎสวนสุนันทา",
+      "year": 2563
+    },
+    {
+      "date": "เม.ย.-มิ.ย. 2563",
+      "title": "โครงการพัฒนาครูอาชีวศึกษาดิจิทัลและสื่อดิจิทัลเพื่อการอาชีพ OVEC (Office of Vocational Education Commission) Timeline ของสำนักงานคณะกรรมการการอาชีวศึกษาร่วมกับมหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ",
+      "year": 2563
+    },
+    {
+      "date": "เม.ย. 2563",
+      "title": "การอบรมทางไกลแบบถ่ายทอดสด เรื่อง เทคนิคการจัดการเรียนการสอนออนไลน์, การพัฒนาศักยภาพรูปแบบการสอนออนไลน์ และการพัฒนาสื่อการสอน ของ มจร.วิทยาลัยสงฆ์",
+      "year": 2563
+    },
+    {
+      "date": "เม.ย. 2563",
+      "title": "การจัดการเรียนการสอนและการจัดการข้อมูลวิจัย Online ในศตวรรษที่ 21 ด้วย Google for Education ด้วยการอบรมทางไกลแบบถ่ายทอดสด ของมหาวิทยาลัยราชภัฎเลย",
+      "year": 2563
+    },
+    {
+      "date": "เม.ย. 2563",
+      "title": "การสัมมนา (ออนไลน์) เรื่อง การเตรียมตัวเพื่อรองรับการเปลี่ยนแปลงไปสู่ยุคดจิทัล ณ มหาวิทยาลัยเฉลิมกาญจนาระยอง",
+      "year": 2563
+    },
+    {
+      "date": "2562",
+      "title": "อบรมการสร้างสติ๊กเกอร์ไลน์ให้กับนักศึกษาปริญญาโท สาขาวิชาเทคโนโลยีสารสนเทศและการสื่อสารเพื่อการศึกษา คณะครุศาสตร์อุตสาหกรรม มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ",
+      "year": 2562
+    },
+    {
+      "date": "2562",
+      "title": "อบรมเชิงปฏิบัติการการใช้ใช้งาน Google for Advance office เพื่อการทำงานร่วมกันบนเครือข่ายออนไลน์ให้กับบุคลากรสายสนับสนุนวิชาการ ณ มหาวิทยาลัยราชภัฎจันทรเกษม",
+      "year": 2562
+    },
+    {
+      "date": "2561",
+      "title": "อบรมการใช้งานระบบความหลากหลายทางชีวภาพในพื้นที่ดอนหอยหลอดและบางกระเจ้า ให้กับสำนักงานพัฒนาธุรกิจการฐานชีวภาพ (องค์การมหาชน)",
+      "year": 2561
+    },
+    {
+      "date": "2560",
+      "title": "อบรมการใช้งาน Biodiversity Digital Library ให้กับสำนักงานพัฒนาธุรกิจการฐานชีวภาพ (องค์การมหาชน)",
+      "year": 2560
+    },
+    {
+      "date": "2560",
+      "title": "อบรมการใช้งานเว็บไซต์แข่งขันฝีมือแรงงานอาเซียน ครั้งที่ 12 ให้กับกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน",
+      "year": 2560
+    },
+    {
+      "date": "2559",
+      "title": "อบรมการใช้งาน Google Application ให้กับกรมคุ้มครองสิทธิและเสรีภาพ กระทรวงยุติธรรม",
+      "year": 2559
+    },
+    {
+      "date": "2558",
+      "title": "โครงการอบรมการใช้งาน Google Application",
+      "year": 2558
+    }
+  ],
+  "projects": [
+    {
+      "period": "2568",
+      "title": "โครงการผลิตบัณฑิตพันธุ์ใหม่และกำลังคนที่มีสมรรถนะเพื่อตอบโจทย์ภาคการผลิตตามนโยบายการปฏิรูปการอุดมศึกษาไทย หลักสูตรการประยุกต์ใช้เทคโนโลยีอัจฉริยะเพื่อพัฒนาสื่อการเรียนการสอนดิจิทัล: บูรณาการ IoT และ AI สำหรับนวัตกรรมการศึกษา",
+      "role": "ผู้สอน/วิทยากร",
+      "funder": "มหาวิทยาลัยราชภัฎสงขลา"
+    },
+    {
+      "period": "ต.ค. 2566- ก.ย. 2567",
+      "title": "แพลตฟอร์มการเรียนรู้ดิจิทัลการสร้างสื่อมัลติมีเดียเพื่อการศึกษา สำหรับนักศึกษาครุศาสตร์อุตสาหกรรม",
+      "role": "หัวหน้าโครงการ",
+      "funder": "มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ"
+    },
+    {
+      "period": "ก.ย.-ต.ค. 2566",
+      "title": "โครงการยกระดับทักษะพัฒนาบุคลากรระยะเร่งด่วนรองรับอุตสาหกรรมเป้าหมาย หลักสูตรฝึกอบรมระยะสั้น (EEC Model Type B) หลักสูตร: การโปรแกรม PLC ขั้นพื้นฐาน",
+      "role": "หัวหน้าโครงการ",
+      "funder": "โครงการเขตพัฒนาพิเศษภาคตะวันออก (อีอีซี): EEC"
+    },
+    {
+      "period": "ส.ค. 2565",
+      "title": "โครงการพัฒนาระบบนิเวศการเรียนรู้ดิจิทัลเกษตรปลอดภัยอัจฉริยะเพื่อพัฒนาทักษะเชิงนวัตกรรมในศตวรรษที่ 21 ของนักเรียนในเขตพื้นที่ภาคกลาง",
+      "role": "ผู้พัฒนาระบบ",
+      "funder": "มหาวิทยาสวนดุสิต วิทยาเขตสุพรรณบุรี"
+    },
+    {
+      "period": "ต.ค. 2563-มี.ค. 2564",
+      "title": "โครงการพัฒนาระบบการให้ความรู้ ในการดำเนินธุรกิจแบบครบวงจร (SME Academy 365)",
+      "role": "ประธานหลักสูตร",
+      "funder": "สำนักงานส่งเสริมวิสาหกิจ ขนาดกลางและขนาดย่อม (สสว. หรือ SME)"
+    },
+    {
+      "period": "ก.ย. 2564",
+      "title": "โครงการเตรียมความพร้อมและพัฒนาอย่างเข้มสำหรับครูผู้ช่วย ประจำปีงบประมาณ พ.ศ. 2564 (รูปแบบออนไลน์)",
+      "role": "ผู้บริหารจัดการห้องเรียนรู้",
+      "funder": "สำนักพัฒนาสมรรถนะครูและบุคลากรอาชีวศึกษา ร่วมกับสำนักงานคณะกรรมการการอาชีวศึกษา"
+    },
+    {
+      "period": "2563",
+      "title": "โครงการพัฒนาระบบบริหารแผนงานเชิงยุทธศาสตร์ (Strategic Plan Management System)",
+      "role": "นักวิจัย",
+      "funder": "กรมการค้าต่างประเทศ"
+    },
+    {
+      "period": "2562",
+      "title": "โครงการศึกษารูปแบบและแนวทางการพัฒนาแหล่งการเรียนรู้สมัยใหม่ในยุคดิจิทัลที่เหมาะสมกับผู้เรียนในวัยแรงงาน",
+      "role": "นักวิจัย",
+      "funder": "สำนักงานสภาเลขาธิการการศึกษา"
+    },
+    {
+      "period": "2562",
+      "title": "โครงการพัฒนาระบบ Thai PBS Media Stock",
+      "role": "นักคอมพิวเตอร์กราฟิก",
+      "funder": "Thai PBS"
+    },
+    {
+      "period": "ก.ย. - ธ.ค. 2561",
+      "title": "โครงการพัฒนาฐานข้อมูลเชิงแผนที่ความหลากหลายทางชีวภาพ ในพื้นที่ดอนหอยหลอดและคุ้งบางกะเจ้า",
+      "role": "ผู้จัดการโครงการ",
+      "funder": "สำนักงานพัฒนาเศรษฐกิจจากฐานชีวภาพ (องค์การมหาชน)"
+    },
+    {
+      "period": "มี.ค. - ธ.ค. 2561",
+      "title": "โครงการพัฒนาระบบฐานข้อมูลเพื่อการเรียนรู้อ้างอิงมาตรฐานการปฏิบัติงานในกิจการสื่อสาธารณะ ระยะที่ 2 ของ Thai PBS",
+      "role": "ผู้ทดสอบระบบ",
+      "funder": "Thai PBS"
+    },
+    {
+      "period": "พ.ย. 2560 - กพ. 2561",
+      "title": "โครงการจัดจ้างที่พัฒนาเว็บไซต์แข่งขันฝีมือแรงงานอาเซียน ครั้งที่ 12",
+      "role": "นักคอมพิวเตอร์กราฟิก",
+      "funder": "กรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน"
+    },
+    {
+      "period": "พ.ค. - ส.ค. 2561",
+      "title": "โครงการจัดทำ Biodiversity Digital Library ห้องสมุดความหลากหลายทางชีวภาพในรูปแบบดิจิตอล",
+      "role": "ผู้จัดการโครงการ",
+      "funder": "สำนักงานพัฒนาเศรษฐกิจจากฐานชีวภาพ (องค์การมหาชน)"
+    },
+    {
+      "period": "2560",
+      "title": "โครงการพัฒนาสื่ออิเล็กทรอนิกส์มาตรฐาน EPUB 3",
+      "role": "ผู้พัฒนา",
+      "funder": "ศูนย์เทคโนโลยีอิเล็กทรอนิกส์และคอมพิวเตอร์แห่งชาติ (NECTEC)"
+    },
+    {
+      "period": "2559-2560",
+      "title": "โครงการออกแบบสถาปัตยกรรมองค์กร (Enterprise Architecture : EA)",
+      "role": "ผู้ประสานงานโครงการ",
+      "funder": "กรมทางหลวง"
+    },
+    {
+      "period": "2559",
+      "title": "โครงการปรับปรุงเว็บไซต์อาหารเสริม (นมโรงเรียน)",
+      "role": "ผู้ประสานงานโครงการ",
+      "funder": "องค์การส่งเสริมกิจการโคนมแห่งประเทศไทย"
+    },
+    {
+      "period": "2559",
+      "title": "โครงการพัฒนาระบบสารสนเทศเพื่อบริหารจัดการ PAWN Academy",
+      "role": "นักทดสอบระบบ",
+      "funder": "สำนักงานธนานุเคราะห์"
+    }
+  ],
+  "journals": [
+    {
+      "cite": "Naphatsanan Suwannawong, Phatchareephorn Bangkheow, Prachyanun Nilsook, Panita Wannapiroon, Siwaporn Linthaluek, and Jidapha Yoorubsuk, \"AI-Based Model with Intelligent Production Stages for Educational Video Creation,\" International Journal of Information and Education Technology, vol. 16, no. 1, pp. 164-173, 2026",
+      "url": "",
+      "year": "2026",
+      "scope": "intl"
+    },
+    {
+      "cite": "Supa Wera, Kamkhuntod, Sayam, Wannapiroon, Naphong, Wannapiroon, Panita, Aumgri, Charinthorn, Linthaluek, Siwaporn (2025). International Virtual Communities of Practice (I-VCoP) with Immersive Learning Ecosystem for Enhancing Critical Communication Skills in Multicultural Society. International Journal of Information and Education Technology. Vol. 15(2), 335-347. Doi: 10.18178/ijiet.2025.15.2.2246",
+      "url": "",
+      "year": "2025",
+      "scope": "intl"
+    },
+    {
+      "cite": "Linthaluek, S., Chanthra, R., Suwannawong, N., Siriwattananon, N., Chunngam, B., & Satitpong, P. (2024). Multimedia in education: Readiness, expertise and multimedia needs in education. International Education Studies, 17(6), 1",
+      "url": "https://doi.org/10.5539/ies.v17n6p1",
+      "year": "2024",
+      "scope": "intl"
+    },
+    {
+      "cite": "Sorrachai Shawarangkoon, Atis Kucharoenthavorn, Naphong Wannapiroon, Chatchada Chawarangkoon, Siwaporn Linthaluek, and Panita Wannapiroon, \"Immersive Living Museum with Augmented Reality Technology, integrated Traditional Art and Digital Art to Enhance Historical Knowledge and Learning Attraction,\" International Journal of Information and Education Technology. vol. 14, no. 11, pp. 1638-1651, 2024",
+      "url": "",
+      "year": "2024",
+      "scope": "intl"
+    },
+    {
+      "cite": "วีรดา โฉมเชิด, ณัฐกมล หอมยามเย็น, ศิวพร ลินทะลึก* และวันเพ็ญ ผลิศร. (2567). การพัฒนาระบบการติดตามการดำเนินโครงการด้วยจินตทัศน์ข้อมูลเพื่อสนับสนุนการตัดสินใจในการบริหารจัดการองค์กร. วารสารเมธีวิจัย. 1(5): 1-11",
+      "url": "https://so16.tci-thaijo.org/index.php/SJ_SS/article/view/541/730",
+      "year": "2567",
+      "scope": "nat"
+    },
+    {
+      "cite": "เรืองทิพย์ เย็นจะบก, ศิริลักษณ์ ห่วงเอี่ยม, ศิวพร ลินทะลึก* และวันเพ็ญ ผลิศร. (2567). การสร้างสื่อการ์ตูนแอนิเมชัน 3 มิติ เรื่อง การเรียนรู้ของเครื่อง. วารสารครุศาสตร์อุตสาหกรรม, 23(2), 100–109",
+      "url": "https://doi.org/10.55003/JIE.23212",
+      "year": "2567",
+      "scope": "nat"
+    },
+    {
+      "cite": "Linthaluek, S., Wannapiroon, P., & Nilsook, P. (2023). The Landscape of Digital Technology to Enhance the Digital Researcher. International Education Studies, 16(2), 180",
+      "url": "https://doi.org/10.5539/ies.v16n2p180",
+      "year": "2023",
+      "scope": "intl"
+    },
+    {
+      "cite": "กฤตย์ ธารารัตน์สุวรรณ, รัตนาภรณ์ จันทรา, อภิภู สิทธิภูมิมงคล, ธนพัฒน์ ศรีวรรณธนะ และศิวพร ลินทะลึก. (2565). การพัฒนารูปแบบการบริหารจัดการสินค้าสุดยอดหนึ่งตำบลหนึ่งผลิตภัณฑ์ในจังหวัดสุพรรณบุรี. วารสารการบริหารและนิเทศการศึกษา. 13(3): 110-121",
+      "url": "https://so20.tci-thaijo.org/index.php/JAD/article/view/557/487",
+      "year": "2565",
+      "scope": "nat"
+    },
+    {
+      "cite": "กฤตย์ ธารารัตน์สุวรรณ, รัตนาภรณ์ จันทรา, อภิภู สิทธิภูมิมงคล, ธนพัฒน์ ศรีวรรณธนะ และศิวพร ลินทะลึก. (2565). แผนแม่บทศูนย์การเรียนรู้ศิลปวัฒนธรรม เชื้อสายไทยมอญรามัญกลุ่มวิสาหกิจชุมชนบ้านหนองลิง อำเภอสองพี่น้อง จังหวัดสุพรรณบุรี. วารสารการบริหารและนิเทศการศึกษา. 13(3): 101-109",
+      "url": "https://so20.tci-thaijo.org/index.php/JAD/article/view/556/486",
+      "year": "2565",
+      "scope": "nat"
+    },
+    {
+      "cite": "Eumbunnapong, K., Srikong, M., Prasongmanee, C., Warasart, M., Suwannawong, N., Linthaluek, S., & Sawangkul, S. (2021). Technology Acceptance Model: Cloud HD Video Meetings in the Context of Medical Education. International Journal of Educational Communications and Technology, 1(1), 40-58",
+      "url": "",
+      "year": "2021",
+      "scope": "intl"
+    },
+    {
+      "cite": "ศิวพร ลินทะลึก พินันทา ฉัตรวัฒนา และพัลลภ พิริยะสุรวงศ์. (2563). “รูปแบบการเรียนรู้วิจัยเป็นฐานโดยใช้คลังปัญญาดิจิทัลเพื่อพัฒนาทักษะกาเรขียนโครงการวิจัยของนักศึกษาระดับบัณฑิตศึกษา.” วารสารครุศาสตร์อุตสาหกรรม พระจอมเกล้าพระนครเหนือ. ปีที่ 11 ฉบับที่ 3",
+      "url": "",
+      "year": "2563",
+      "scope": "nat"
+    },
+    {
+      "cite": "วิษณุ นิตยธรรมกุล, ภุมรินทร์ แซ่ลิ่ม, รายิน อโรร่า, วราลี อภินิเวศ, ปณิตา วรรณพิรุณ, พัลลภ พิริยะสุรวงศ์, ปรัชญนันท์ นิลสุข, ศิวพร ลินทะลึก. (2563). “การนำเสนอกระบวนการวิจัยและพัฒนานวัตกรรมในระบบบริการการแพทย์ฉุกเฉิน” วารสารวิชาการ การแพทย์ภัยพิบัติและฉุกเฉินเจ้าฟ้าจุฬาภรณ์ ปีที่ 1 ฉบับที่ 1 : 10-22",
+      "url": "",
+      "year": "2563",
+      "scope": "nat"
+    }
+  ],
+  "confs": [
+    {
+      "cite": "จินตพัฒน์ อั้นสวัสดิ์, กฤษศลิน โฆษิตวรกิจกุล และศิวพร ลินทะลึก. (2567). “การออกแบบโลกเสมือนจริง 3 มิติบนเมตาเวิร์สสำหรับการแนะนำสาขาวิชาวิศวกรรมคอมพิวเตอร์.” ในงานการประชุมวิชาการระดับชาติด้านวิทยาศาสตร์และเทคโนโลยี ครั้งที่ 8, จังหวัดกรุงเทพมหานคร",
+      "url": "",
+      "year": "2567",
+      "scope": "nat"
+    },
+    {
+      "cite": "วทัญญู สุขสมบูรณ์ กาญจน์ สายสิงห์ วันเพ็ญ ผลิศร และศิวพร ลินทะลึก. (2566). “การพัฒนาระบบนำชมสิ่งแวดล้อมเสมือนจริงของ สามชุก ตลาดร้อยปี.” ในงานประชุมวิชาการระดับปริญญาตรีด้านคอมพิวเตอร์ภูมิภาคเอเชีย ครั้งที่ 11 (AUC22023), จังหวัดนครสวรรค์",
+      "url": "",
+      "year": "2566",
+      "scope": "nat"
+    },
+    {
+      "cite": "สุนารี โชระเวก ศิวพร ลินทะลึก และบุญธิดา ชุนงาม. (2566). “การพัฒนาแอปพลิเคชันคำศัพท์ภาษาอังกฤษสำหรับนักเรียน ชั้นประถมศึกษาปีที่ 3 บนระบบปฏิบัติการแอนดรอยด์.” ในงานประชุมวิชาการระดับปริญญาตรีด้านคอมพิวเตอร์ภูมิภาคเอเชีย ครั้งที่ 11 (AUC22023), จังหวัดนครสวรรค์",
+      "url": "",
+      "year": "2566",
+      "scope": "nat"
+    },
+    {
+      "cite": "วรนน ยินดี ภูตะวัน ฉายอรุณ และศิวพร ลินทะลึก. (2565). “การออกแบบระบบควบคุมสำหรับเมืองอัจฉริยะผ่านการเชื่อมโยงสรรถสิ่ง.” ใน การประชุมวิชาการระดับชาติ ครั้งที่ 19 มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตกำแพงแสน, จังหวัดนครปฐม",
+      "url": "",
+      "year": "2565",
+      "scope": "nat"
+    },
+    {
+      "cite": "Linthaluek, S., Wannapiroon, P. and Nilsook, P. (2021). “Gamification Ecosystem for Research-based Learning.” The International STEM Education Conference (iSTEM-Ed) November 10-12, 2021",
+      "url": "",
+      "year": "2021",
+      "scope": "intl"
+    },
+    {
+      "cite": "กฤตย์ษุพัช สารนอก กนกรัตน์ จิรสัจจานุกูล ศิวพร ลินทะลึก และสุขุม พระเดชพงษ์. (2563). “ระบบนิเวศการเรียนรู้ดิจิทัลด้วยการเล่าเรื่องแบบดิจิทัลสำหรับนักศึกษาวิชาชีพครู.” ใน การประชุมวิชาการและเผยแพร่ผลงานวิจัยคัดสรร สาขาวิชาศึกษาศาสตร์ระดับชาติ ครั้งที่ 4 : การศึกษายุค Digital Disruption in Education, จังหวัดนครราชสีมา",
+      "url": "",
+      "year": "2563",
+      "scope": "nat"
+    }
+  ],
+  "profile": {
+    "nameTh": "ดร.ศิวพร ลินทะลึก",
+    "nameEn": "Dr. Siwaporn Linthaluek",
+    "nickname": "อาจารย์เจนนี่",
+    "title": "อาจารย์ประจำหลักสูตร สาขาวิชาเทคโนโลยีดิจิทัลมีเดีย",
+    "org": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยธนบุรี",
+    "summary": "อาจารย์และนักวิจัยด้านเทคโนโลยีสารสนเทศและปัญญาประดิษฐ์เพื่อการศึกษา ปริญญาเอกจาก มจพ. มีประสบการณ์สอนระดับอุดมศึกษามากกว่า 6 ปี เป็นวิทยากรอบรม AI และเทคโนโลยีดิจิทัลให้หน่วยงานภาครัฐ เอกชน และสถาบันการศึกษาทั่วประเทศกว่า 200 ครั้ง พร้อมผลงานตีพิมพ์ในวารสารนานาชาติที่อยู่ในฐานข้อมูล Scopus",
+    "tags": [
+      "AI for Education",
+      "Digital Media",
+      "Instructional Design",
+      "Data Visualization",
+      "Corporate Trainer"
+    ],
+    "emails": [
+      "jennie.siwaporn@gmail.com",
+      "siwaporn@thonburi-u.ac.th"
+    ],
+    "facebook": "อาจารย์เจนนี่",
+    "location": "กรุงเทพมหานคร ประเทศไทย"
+  },
+  "education": [
+    {
+      "year": "2565",
+      "degree": "ปริญญาเอก",
+      "program": "ปรัชญาดุษฎีบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศและการสื่อสารเพื่อการศึกษา",
+      "school": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.)",
+      "note": ""
+    },
+    {
+      "year": "2561",
+      "degree": "ปริญญาโท",
+      "program": "วิทยาศาสตรมหาบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศและการสื่อสารเพื่อการศึกษา",
+      "school": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.)",
+      "note": ""
+    },
+    {
+      "year": "2559",
+      "degree": "ปริญญาตรี",
+      "program": "ครุศาสตร์อุตสาหกรรมบัณฑิต สาขาวิชาเทคโนโลยีคอมพิวเตอร์",
+      "school": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.)",
+      "note": "เกียรตินิยม"
+    }
+  ],
+  "skills": [
+    {
+      "group": "ปัญญาประดิษฐ์และระบบอัตโนมัติ",
+      "items": [
+        "Generative AI",
+        "AI Agent",
+        "n8n",
+        "Make.com",
+        "Microsoft Copilot",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "group": "ข้อมูลและการวิเคราะห์",
+      "items": [
+        "Looker Studio",
+        "Power BI",
+        "Data Visualization",
+        "Data Analytics",
+        "Excel ขั้นสูง"
+      ]
+    },
+    {
+      "group": "สื่อดิจิทัลและมัลติมีเดีย",
+      "items": [
+        "Canva",
+        "Photoshop",
+        "Illustrator",
+        "Adobe Premiere Pro",
+        "Kdenlive",
+        "Infographic",
+        "Digital Content"
+      ]
+    },
+    {
+      "group": "การพัฒนาระบบและเกม",
+      "items": [
+        "Learning Management System",
+        "Unity 2D/3D",
+        "AR/VR",
+        "พัฒนาเว็บไซต์",
+        "Python (Colab)"
+      ]
+    },
+    {
+      "group": "แพลตฟอร์มการเรียนรู้",
+      "items": [
+        "Google Workspace for Education",
+        "Microsoft 365 for Education",
+        "MS Teams",
+        "Quizizz",
+        "ClassPoint"
+      ]
+    }
+  ]
+};
+
+/* ---------- ตัวช่วย ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, cls, html) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (html != null) n.innerHTML = html;
+  return n;
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const yearBE = y => {
+  const n = parseInt(y, 10);
+  if (!n) return '—';
+  return n < 2500 ? String(n + 543) : String(n);
+};
+
+/* ---------- Hero ---------- */
+const p = RESUME.profile;
+$('#heroEyebrow').textContent = 'ยินดีต้อนรับ · ' + p.nickname;
+$('#heroName').innerHTML = '<span class="accent">' + esc(p.nameTh) + '</span>';
+$('#heroEn').textContent = p.nameEn;
+$('#heroRole').textContent = p.title;
+$('#heroOrg').textContent = p.org;
+$('#heroSummary').textContent = p.summary;
+p.tags.forEach(t => $('#heroTags').append(el('li', 'tag', esc(t))));
+document.title = p.nameTh + ' | Resume';
+
+/* ---------- ตัวเลขสรุป ---------- */
+const intlCount = RESUME.journals.filter(j => j.scope === 'intl').length;
+const stats = [
+  [RESUME.talks.length + '+', 'ครั้งที่เป็นวิทยากร'],
+  [RESUME.journals.length + RESUME.confs.length, 'ผลงานตีพิมพ์'],
+  [intlCount, 'วารสารนานาชาติ'],
+  [RESUME.projects.length, 'โครงการภาครัฐ']
+];
+stats.forEach(([n, l]) => {
+  const s = el('div', 'stat');
+  s.append(el('b', null, esc(n)), el('span', null, esc(l)));
+  $('#statBar').append(s);
+});
+
+/* ---------- จุดแข็ง ---------- */
+const strengths = [
+  ['สอนและออกแบบหลักสูตร', 'อาจารย์ประจำหลักสูตรระดับปริญญาตรี รับผิดชอบรายวิชาด้านเทคโนโลยีดิจิทัลมีเดีย มัลติมีเดีย และการพัฒนาสื่อการเรียนรู้ พร้อมประสบการณ์อาจารย์พิเศษหลายสถาบัน'],
+  ['วิทยากรระดับประเทศ', 'อบรม AI และเทคโนโลยีดิจิทัลให้กระทรวง กรม โรงพยาบาล มหาวิทยาลัย สถานศึกษา และบริษัทเอกชน รวมถึงความร่วมมือกับ Microsoft Thailand, สสวท. และ สพฐ.'],
+  ['นักวิจัยที่ตีพิมพ์ต่อเนื่อง', 'ผลงานในวารสารนานาชาติฐาน Scopus ด้าน AI เพื่อการศึกษา ระบบนิเวศการเรียนรู้ดิจิทัล และเทคโนโลยีอิมเมอร์ซีฟ พร้อมประสบการณ์เป็นหัวหน้าโครงการวิจัย'],
+  ['พัฒนาระบบและวิเคราะห์ข้อมูล', 'ออกแบบและพัฒนาแพลตฟอร์มการเรียนรู้ ระบบฐานข้อมูล แดชบอร์ดวิเคราะห์ข้อมูล และระบบงานอัตโนมัติสำหรับองค์กร']
+];
+strengths.forEach(([t, d]) => {
+  const c = el('div', 'card');
+  c.append(el('h3', 'card__title', esc(t)), el('p', 'card__sub', esc(d)));
+  $('#strengths').append(c);
+});
+
+/* ---------- การศึกษา ---------- */
+RESUME.education.forEach(e => {
+  const li = el('li');
+  const c = el('div', 'card');
+  c.append(el('span', 'card__year', esc(e.year)));
+  c.append(el('h3', 'card__title', esc(e.degree) + (e.note ? ' <span class="mini mini--role">' + esc(e.note) + '</span>' : '')));
+  c.append(el('p', 'card__sub', esc(e.program) + '<br>' + esc(e.school)));
+  li.append(c);
+  $('#eduList').append(li);
+});
+
+/* ---------- ประสบการณ์ทำงาน ---------- */
+$('#workCount').textContent = RESUME.work.length + ' ตำแหน่ง';
+RESUME.work.forEach((w, i) => {
+  const li = el('li');
+  const c = el('div', 'card' + (i === 0 ? ' card--now' : ''));
+  if (i === 0) c.append(el('span', 'now-flag', 'ปัจจุบัน'));
+  c.append(el('span', 'card__year', esc(w.period)));
+  c.append(el('h3', 'card__title', esc(w.role)));
+  c.append(el('p', 'card__sub', esc(w.org)));
+  li.append(c);
+  $('#workList').append(li);
+});
+
+/* ---------- ผลงานตีพิมพ์ ---------- */
+function renderPubs(list, target) {
+  const box = $(target);
+  list.forEach(pub => {
+    const d = el('div', 'pub' + (pub.scope === 'intl' ? ' pub--intl' : ''));
+    const y = el('div', 'pub__year', esc(yearBE(pub.year)) + '<small>' + (pub.scope === 'intl' ? 'นานาชาติ' : 'ในประเทศ') + '</small>');
+    const body = el('div');
+    body.append(el('p', null, esc(pub.cite)));
+    if (pub.url) {
+      const a = el('a', null, 'เปิดลิงก์ผลงาน ↗');
+      a.href = pub.url; a.target = '_blank'; a.rel = 'noopener';
+      body.append(a);
+    }
+    d.append(y, body);
+    box.append(d);
+  });
+}
+renderPubs(RESUME.journals, '#journalList');
+renderPubs(RESUME.confs, '#confList');
+$('#pubCount').textContent = (RESUME.journals.length + RESUME.confs.length) + ' รายการ';
+
+/* ---------- โครงการ ---------- */
+$('#projCount').textContent = RESUME.projects.length + ' โครงการ';
+RESUME.projects.forEach(pr => {
+  const c = el('div', 'card');
+  c.append(el('span', 'card__year', esc(pr.period)));
+  c.append(el('h3', 'card__title', esc(pr.title)));
+  const meta = el('div', 'card__meta');
+  meta.append(el('span', 'mini mini--role', esc(pr.role)));
+  meta.append(el('span', 'mini mini--fund', 'ทุน: ' + esc(pr.funder)));
+  c.append(meta);
+  $('#projectList').append(c);
+});
+
+/* ---------- วิทยากร: ค้นหา + กรองปี + แสดงเพิ่มเติม ---------- */
+const PAGE = 12;
+let shown = PAGE;
+const talks = RESUME.talks;
+$('#talkCount').textContent = talks.length + ' ครั้ง';
+
+const years = [...new Set(talks.map(t => t.year).filter(Boolean))].sort((a, b) => b - a);
+const sel = $('#talkYear');
+sel.append(new Option('ทุกปี', 'all'));
+years.forEach(y => sel.append(new Option(String(y), String(y))));
+
+function filtered() {
+  const q = $('#talkSearch').value.trim().toLowerCase();
+  const y = sel.value;
+  return talks.filter(t =>
+    (y === 'all' || String(t.year) === y) &&
+    (!q || (t.title + ' ' + t.date).toLowerCase().includes(q))
+  );
+}
+
+function renderTalks() {
+  const list = filtered();
+  const box = $('#talkList');
+  box.innerHTML = '';
+  if (!list.length) {
+    box.append(el('li', 'empty', 'ไม่พบรายการที่ตรงกับคำค้น ลองเปลี่ยนคำค้นหรือเลือกปีอื่น'));
+    $('#talkMore').style.display = 'none';
+    $('#talkResult').textContent = 'พบ 0 รายการ';
+    return;
+  }
+  list.slice(0, shown).forEach(t => {
+    const li = el('li', 'talk');
+    li.append(el('span', 'talk__date', esc(t.date)));
+    li.append(el('span', 'talk__title', esc(t.title)));
+    box.append(li);
+  });
+  $('#talkResult').textContent = 'พบ ' + list.length + ' รายการ · แสดง ' + Math.min(shown, list.length);
+  const btn = $('#talkMore');
+  btn.style.display = shown >= list.length ? 'none' : '';
+  btn.textContent = 'แสดงเพิ่มเติม (' + (list.length - shown) + ' รายการ)';
+}
+
+$('#talkSearch').addEventListener('input', () => { shown = PAGE; renderTalks(); });
+sel.addEventListener('change', () => { shown = PAGE; renderTalks(); });
+$('#talkMore').addEventListener('click', () => { shown += 24; renderTalks(); });
+renderTalks();
+
+/* ---------- ทักษะ ---------- */
+RESUME.skills.forEach(g => {
+  const box = el('div', 'skillgroup');
+  box.append(el('h3', null, esc(g.group)));
+  const ul = el('ul', 'chips');
+  g.items.forEach(i => ul.append(el('li', null, esc(i))));
+  box.append(ul);
+  $('#skillList').append(box);
+});
+
+/* ---------- ติดต่อ ---------- */
+const cl = $('#contactList');
+p.emails.forEach(m => {
+  const li = el('li');
+  li.append(el('span', 'ico', '@'));
+  const a = el('a', null, esc(m)); a.href = 'mailto:' + m;
+  li.append(a);
+  cl.append(li);
+});
+const fb = el('li');
+fb.append(el('span', 'ico', 'f'), el('span', null, 'Facebook Fanpage: ' + esc(p.facebook)));
+cl.append(fb);
+const loc = el('li');
+loc.append(el('span', 'ico', '◎'), el('span', null, esc(p.location)));
+cl.append(loc);
+
+$('#footText').textContent = '© ' + new Date().getFullYear() + ' ' + p.nameTh + ' · จัดทำด้วย HTML, CSS และ JavaScript · ฟอนต์ Noto Sans Thai';
+
+/* ---------- พิมพ์ ---------- */
+$('#printBtn').addEventListener('click', () => {
+  const t = $('#talkSearch').value, y = sel.value, s = shown;
+  $('#talkSearch').value = ''; sel.value = 'all'; shown = talks.length;
+  renderTalks();
+  window.print();
+  $('#talkSearch').value = t; sel.value = y; shown = s;
+  renderTalks();
+});
+
+/* ---------- ไฮไลต์เมนูตามตำแหน่งเลื่อน ---------- */
+const links = [...document.querySelectorAll('.navlinks a')];
+const sections = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+if ('IntersectionObserver' in window) {
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id ? 'true' : 'false'));
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(s => spy.observe(s));
+
+  /* ---------- เอฟเฟกต์ปรากฏตอนเลื่อน ---------- */
+  const targets = document.querySelectorAll('.card, .pub, .stat, .skillgroup, .contact');
+  targets.forEach(t => t.classList.add('reveal'));
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
+    });
+  }, { threshold: .08 });
+  targets.forEach(t => io.observe(t));
+}
+</script>
+</body>
+</html>
